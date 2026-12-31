@@ -1,0 +1,2005 @@
+a group of	어 그룹 오브
+a large number of	어 라지 넘버 오브
+a number of	어 넘버 오브
+ability	어빌러티
+ability to	어빌러티 투
+accelerate	액셀러레이트
+accept	억셉트
+access	액세스
+access to	액세스 투
+accessible	액세서블
+accessory	액세서리
+accidentally	액시덴털리
+accommodate	어카머데이트
+accommodate a change	어카머데이트 어 체인지
+accomplish	어캄플리시
+according to	어코딩 투
+account	어카운트
+account account relationship	어카운트 어카운트 릴레이션십
+account balance	어카운트 밸런스
+account contact relationship	어카운트 칸택트 릴레이션십
+account group	어카운트 그룹
+account hierarchy	어카운트 하이어라키
+account owner	어카운트 오우너
+account payables	어카운트 페이어블즈
+account reciprocal role	어카운트 리시프러컬 로울
+account status	어카운트 스테이터스
+account-account relationship	어카운트 어카운트 릴레이션십
+account-contact relationship	어카운트 칸택트 릴레이션십
+accounting	어카운팅
+accounts	어카운츠
+accuracy	애큐러시
+accurate	애큐럿
+accurately	애큐럿리
+achieve	어치브
+acknowledge	액날리지
+across	어크로스
+across industries	어크로스 인더스트리즈
+action	액션
+action item	액션 아이템
+action plan	액션 플랜
+action plan item	액션 플랜 아이템
+action plan task	액션 플랜 태스크
+action plan template	액션 플랜 템플릿
+action plans	액션 플랜즈
+actionable	액셔너블
+actions	액션즈
+activate	액티베이트
+activation	액티베이션
+active	액티브
+activities	액티비티즈
+activities & objects to roll up	액티비티즈 앤 아브젝츠 투 롤 업
+activity	액티비티
+actual	액추얼
+actual value	액추얼 밸류
+actually	액추얼리
+ad-hoc	애드혹
+add	애드
+add up to	애드 업 투
+addition	어디션
+additional	어디셔널
+address	어드레스
+adjudication	어주디케이션
+adjust	어저스트
+adjustment	어저스트먼트
+admin	어드민
+administration	어드미니스트레이션
+administrator	어드미니스트레이터
+adopt	어답트
+advanced	어드밴스트
+advanced currency management	어드밴스드 커런시 매니지먼트
+advertise	애드버타이즈
+advise	어드바이즈
+affect	어펙트
+after-save	애프터 세이브
+agency	에이전시
+agent	에이전트
+agents	에이전츠
+aggregate	애그리게이트
+aggregated	애그리게이티드
+ahead	어헤드
+aim to	에임 투
+alert	얼러트
+alert a about b	얼러트
+alerts	얼러츠
+all	올
+allocation	앨러케이션
+allow	얼라우
+allow for	얼라우 포
+amazing	어메이징
+amount	어마운트
+an	언
+analytics	애널리틱스
+and	앤드
+announce	어나운스
+annual	애뉴얼
+annual review	애뉴얼 리뷰
+another	어너더
+apex	에이펙스
+apex callout	에이펙스 콜아웃
+apex trigger	에이펙스 트리거
+api	에이피아이
+api only user	에이피아이 온리 유저
+app	앱
+apparel	어패럴
+appear	어피어
+appear as	어피어 애즈
+append	어펜드
+appexchange	앱 익스체인지
+appexchange package	앱익스체인지 패키지
+applicant	애플리컨트
+application	애플리케이션
+apply	어플라이
+apply for a loan	어플라이 포 어 론
+apply to	어플라이 투
+approach	어프로치
+appropriate	어프로프리엇
+approval	어프루벌
+approval process	어프루벌 프로세스
+approval workflow	어프루벌 워크플로우
+approve	어프루브
+approved	어프루브드
+approver	어프루버
+apps	앱스
+arc relationship graph builder	아크 릴레이션십 그래프 빌더
+archive	아카이브
+area	에어리어
+article	아티클
+as	애즈
+as a result	애즈 어 리절트
+as expected	애즈 익스펙티드
+as is	애즈 이즈
+as long as	애즈 롱 애즈
+as much as possible	애즈 머치 애즈 파서블
+as necessary	애즈 네서세리
+as part of	애즈 파트 오브
+as such	애즈 서치
+as well as	애즈 웰 애즈
+ascending	어센딩
+aspect	애스펙트
+assessment	어세스먼트
+asset	애셋
+asset management firm	애셋 매니지먼트 펌
+assets & liabilities	애세츠 앤 라이어빌리티즈
+assets and liabilities	애셋츠 앤 라이어빌러티즈
+assign	어사인
+assigned	어사인드
+assigned to	어사인드 투
+assigned to him	어사인드 투 힘
+assignment	어사인먼트
+assignment logic	어사인먼트 라직
+assist	어시스트
+assist in	어시스트 인
+assistant	어시스턴트
+associate	어소시에이트
+associate a with b	어소시에잇
+associate with	어소시에이트 위드
+associated	어소시에이티드
+associated with	어소시에이티드 위드
+association	어소시에이션
+association type	어소시에이션 타입
+assuming	어수밍
+at a group level	앳 어 그룹 레벌
+at a time	앳 어 타임
+at scale	앳 스케일
+at the household level	앳 더 하우스홀드 레벨
+at the same time	앳 더 세임 타임
+attachment	어태치먼트
+attempt	어템트
+attempt to	어템트 투
+attendee	어텐디
+attorney	어터니
+attorney at law	어터니 앳 로
+attributed to	어트리뷰티드 투
+audit	오딧
+audited	오디티드
+authenticate	어쎈티케이트
+authentication	어센티케이션
+authenticator	어센티케이터
+authorization	오쏘리제이션
+auto	오토
+auto adjudication	오토 어주디케이션
+auto number	오토 넘버
+auto response	오토 리스판스
+auto-response	오토 리스판스
+autocomplete	오토컴플리트
+autolaunched	오토론치트
+automate	오토메이트
+automated	오토메이티드
+automatically	오토매티컬리
+automation	오토메이션
+available	어베일러블
+average	애버리지
+avoid	어보이드
+await	어웨이트
+aware	어웨어
+back	백
+back up	백 업
+back-end	백엔드
+backup	백업
+balance	밸런스
+bank teller	뱅크 텔러
+banker	뱅커
+banner	배너
+bar	바
+based	베이스드
+based on	베이스트 온
+batch job	배치 잡
+be	비
+be able to	비 에이블 투
+be applied to	비 어플라이드 투
+be asked to	비 애스크트 투
+be associated with	비 어소시에이티드 위드
+be aware	비 어웨어
+be aware of	비 어웨어 오브
+be certified to	비 서티파이드 투
+be concerned about	비 컨선드 어바웃
+be engaged in	비 인게이지드 인
+be handled by	비 핸들드 바이
+be included in	비 인클루디드 인
+be interested in	비 인터레스티드 인
+be left blank	비 레프트 블랭크
+be listed as	비 리스티드 애즈
+be looking to	비 루킹 투
+be managed by	비 매니지드 바이
+be modeled on	비 마들드 온
+be modeled using	비 마들드 유징
+be owned by	비 오운드 바이
+be part of	비 파트 오브
+be prompted to	비 프람티드 투
+be related to	비 릴레이티드 투
+be required	비 리콰이어드
+be scheduled to	비 스케줄드 투
+be serviced	비 서비스트
+be set to	비 셋 투
+be stamped with	비 스탬프트 위드
+be supported	비 서포티드
+be unable to	비 언에이블 투
+be yet to	비 옛 투
+before save	비포 세이브
+before-save	비포 세이브
+behavior	비헤이비어
+belong to	빌롱 투
+benchmark	벤치마크
+beneficiary	베네피셔리
+benefit	베네핏
+best practices	베스트 프랙티시즈
+between a and b	비트윈
+beyond	비얀드
+big	빅
+billing	빌링
+billion	빌리언
+bin	빈
+birth	버쓰
+blank	블랭크
+bold	볼드
+bolt	볼트
+book	북
+book of business	북 오브 비즈니스
+bookmark	북마크
+bookmarks	북마크스
+boolean	불리언
+boost	부스트
+both	보쓰
+bottleneck	바틀넥
+boutique	부티크
+branch	브랜치
+branch manager	브랜치 매니저
+branch office	브랜치 오피스
+branch unit	브랜치 유닛
+branch unit customer	브랜치 유닛 커스터머
+branch unit related record	브랜치 유닛 릴레이티드 레코드
+branching	브랜칭
+branded	브랜디드
+branding	브랜딩
+bring over	브링 오버
+broad	브로드
+broadcast	브로드캐스트
+broker	브로커
+brown field	브라운 필드
+bucket	버킷
+budget	버짓
+build	빌드
+builder	빌더
+building block	빌딩 블락
+built-in	빌트 인
+business	비즈니스
+business account	비즈니스 어카운트
+business capability	비즈니스 케이퍼빌리티
+business contact	비즈니스 칸택트
+business entity	비즈니스 엔터티
+business hours	비즈니스 아워즈
+business milestone	비즈니스 마일스톤
+business performance	비즈니스 퍼포먼스
+business rules engine	비즈니스 룰즈 엔진
+business unit	비즈니스 유닛
+button	버튼
+by	바이
+by default	바이 디폴트
+bypass	바이패스
+calculate	캘큘레이트
+calculation	캘큘레이션
+calculation procedure	캘큘레이션 프러시저
+calculator	캘큘레이터
+calendar	캘린더
+calendar days	캘린더 데이즈
+call center agent	콜 센터 에이전트
+call in	콜 인
+call log	콜 로그
+called	콜드
+caller	콜러
+callout	콜아웃
+campaign	캠페인
+can	캔
+cancel	캔슬
+canvas	캔버스
+capabilities	케이퍼빌리티즈
+capability	케이퍼빌러티
+capacity	커패시티
+capture	캡처
+card actions	카드 액션즈
+card state	카드 스테이트
+care	케어
+case	케이스
+cases	케이시스
+categories	캐테고리즈
+categorize	캐터고라이즈
+category	캐터고리
+cause	코즈
+celebration	셀러브레이션
+certain	서튼
+certified	서티파이드
+challenge	챌린지
+change	체인지
+change of address	체인지 오브 어드레스
+changes	체인지스
+channel	채널
+characteristic	캐릭터리스틱
+charitable	채리터블
+charitable trust	채리터블 트러스트
+chart	차트
+chatter	채터
+check	체크
+check in	체크 인
+checkbox	첵박스
+checklist	체크리스트
+chief marketing officer	치프 마케팅 오피서
+child	차일드
+child node	차일드 노우드
+choose	추즈
+chosen	초즌
+chronological order	크라너라지컬 오더
+claim	클레임
+claims management	클레임즈 매니지먼트
+classic	클래식
+classify	클래서파이
+client	클라이언트
+client engagement	클라이언트 인게이지먼트
+client onboarding	클라이언트 온보딩
+clone	클로운
+close	클로즈
+close date	클로즈 데이트
+closed	클로즈드
+closed won	클로즈드 원
+cloud	클라우드
+cluttered	클러터드
+collaborate	컬래버레이트
+collaboration	컬래버레이션
+collaborative	컬래버러티브
+colleague	칼리그
+collect	컬렉트
+collection	컬렉션
+column	칼럼
+columns	컬럼즈
+combination	컴비네이션
+come from	컴 프럼
+come with	컴 위드
+comma	카마
+commercial	커머셜
+commercial banking	커머셜 뱅킹
+commercial banking console	커머셜 뱅킹 콘솔
+commercial customer	커머셜 커스터머
+commercial loan	커머셜 론
+commission	커미션
+committee	커미티
+common interests	커먼 인터레스츠
+common tasks	카먼 태스크스
+communicate	커뮤니케이트
+communities	커뮤니티즈
+community	커뮤니티
+compact	컴팩트
+compact layout	컴팩트 레이아웃
+company	컴퍼니
+company holiday	컴퍼니 할러데이
+company-wide	컴퍼니 와이드
+compare a to b	컴페어
+compatibility	컴패터빌리티
+compile	컴파일
+complain that	컴플레인 댓
+complaint	컴플레인트
+complete	컴플리트
+complete picture	컴플리트 픽처
+completion	컴플리션
+completion date	컴플리션 데이트
+complexity	컴플렉서티
+compliance	컴플라이언스
+compliance manager	컴플라이언스 매니저
+compliant	컴플라이언트
+component	컴포넌트
+components	컴포넌츠
+comprehensive	컴프리헨시브
+computing	컴퓨팅
+concern	컨선
+concierge	칸시에어지
+concurrent	컨커런트
+condition	컨디션
+conditional	컨디셔널
+condominium	컨더미니엄
+conduct	컨덕트
+conducting	컨덕팅
+confidential	칸피덴셜
+confidentiality	칸피덴시앨러티
+configuration	컨피겨레이션
+configure	컨피겨
+confusing	컨퓨징
+connection	커넥션
+connector	커넥터
+consent	컨센트
+consent management	컨센트 매니지먼트
+consider	컨시더
+consider -ing	컨시더
+consider whether	컨시더 웨더
+consideration	컨시더레이션
+consist	컨시스트
+consistency	컨시스턴시
+consistent	컨시스턴트
+console	칸솔
+consolidate	컨살리데이트
+consolidated	컨살리데이티드
+consolidated view	컨설러데이티드 뷰
+constant	컨스턴트
+construct	칸스트럭트
+consultant	컨설턴트
+consulting firm	컨설팅 펌
+consume	컨숨
+consumer	컨수머
+consuming	컨수밍
+contact	칸택트
+contact information	컨택트 인포메이션
+contact reciprocal role	컨택트 리시프러컬 로울
+contact role	칸택트 롤
+contact-contact relationship	칸택트 칸택트 릴레이션십
+contacts	콘택츠
+contacts to multiple accounts	칸택츠 투 멀티플 어카운츠
+contain	컨테인
+container	컨테이너
+containers	컨테이너스
+contains	컨테인즈
+contract	칸트랙트
+contractor	칸트랙터
+contractual	컨트랙추얼
+contribute	컨트리뷰트
+contribution	칸트리뷰션
+control	컨트로울
+controlled by parent	컨트롤드 바이 페어런트
+controlling	컨트롤링
+conversation	칸버세이션
+conversion	컨버전
+convert	컨버트
+convert a to b	컨버트
+converted	컨버티드
+coordinate	코오디네이트
+coordinates	코오디니츠
+copious	코피어스
+copy	카피
+core	코어
+corporate	코퍼럿
+corporate currency	코퍼릿 커런시
+corporate headquarters	코퍼릿 헤드쿼터즈
+correct	커렉트
+correctly	커렉틀리
+correspond to	커러스판드 투
+corresponding	코러스판딩
+count	카운트
+cover	커버
+create	크리에이트
+created	크리에이티드
+creation	크리에이션
+credentials	크리덴셜즈
+credit union	크레딧 유니언
+criteria	크라이티어리아
+criteria-based	크라이티어리아 베이스드
+criteria-based sharing rule	크라이티리아 베이스트 셰어링 룰
+critical	크리티컬
+crm	씨알엠
+cross-object	크로스 오브젝트
+cross-sell	크로스셀
+currency	커런시
+currency iso code	커런시 아이에스오 코드
+current	커런트
+current state	커런트 스테이트
+currently	커런틀리
+custodian	커스토디언
+custom	커스텀
+custom component	커스텀 컴포넌트
+custom field	커스텀 필드
+custom metadata	커스텀 메타데이터
+custom object	커스텀 아브젝트
+custom relationship group	커스텀 릴레이션십 그룹
+custom report type	커스텀 리포트 타입
+custom settings	커스텀 세팅즈
+customer	커스터머
+customer centric	커스터머 센트릭
+customer community	커스터머 커뮤니티
+customer rep	커스터머 렙
+customer-centric	커스터머 센트릭
+customers	커스터머즈
+customizable	커스터마이저블
+customization	커스터마이제이션
+customize	커스터마이즈
+customized	커스터마이즈드
+dashboard	대시보드
+dashboards	대시보즈
+data	데이터
+data backup	데이터 백업
+data consumption framework	데이터 컨섬션 프레임워크
+data export	데이터 엑스포트
+data import wizard	데이터 임포트 위저드
+data loader	데이터 로더
+data migration	데이터 마이그레이션
+data processing engine	데이터 프로세싱 엔진
+data type	데이터 타입
+dataraptor	데이터 랩터
+date	데이트
+date of birth	데이트 오브 버스
+date offset	데이트 오프셋
+dated exchange rates	데이티드 익스체인지 레이츠
+dates	데이츠
+day	데이
+days	데이즈
+deactivate	디액티베이트
+deadline	데드라인
+deal	딜
+deal pipeline	딜 파이프라인
+deal with	딜 위드
+deals	딜즈
+debug	디버그
+decide	디사이드
+decimal	데서멀
+decision	디시전
+deck	덱
+decrease	디크리스
+dedicated	데디케이티드
+deduplication rules	디듀플리케이션 룰스
+deepen	디펀
+default	디폴트
+default value	디폴트 밸류
+defaults	디폴츠
+define	디파인
+define if	디파인 이프
+delay	딜레이
+delegate	델리게이트
+delegated	델리게이티드
+delegated administrator	델리게이티드 어드미니스트레이터
+delete	딜리트
+deleted	딜리티드
+deliver	딜리버
+deliverable	딜리버러블
+delivery stage	딜리버리 스테이지
+demo	데모
+department	디파트먼트
+dependency	디펜던시
+dependent	디펜던트
+depending on	디펜딩 온
+deploy	디플로이
+deployed	디플로이드
+deployment	디플로이먼트
+deposit	디파짓
+deselect	디셀렉트
+design	디자인
+design phase	디자인 페이즈
+designate	데지그네이트
+designate a as b	데지그네이트
+detail	디테일
+detail page	디테일 페이지
+detailed	디테일드
+determine	디터민
+developer	디벨로퍼
+developer console	디벨로퍼 콘솔
+developer org	디벨로퍼 오그
+development	디벨럽먼트
+device	디바이스
+different	디퍼런트
+difficulty	디피컬티
+digit	디짓
+digitally	디지털리
+digitally enable	디지털리 이네이블
+digitize	디지타이즈
+direct	디렉트
+direct report	디렉트 리포트
+directly	디렉틀리
+directly within	디렉틀리 위딘
+director	디렉터
+disable	디스에이블
+discount	디스카운트
+discover	디스커버
+discovery framework	디스커버리 프레임워크
+discovery session	디스커버리 세션
+display	디스플레이
+displayed	디스플레이드
+distribute	디스트리뷰트
+diverse	다이버스
+division	디비전
+do business with	두 비즈니스 위드
+do so	두 소
+document checklist item	다큐먼트 체크리스트 아이템
+document generation	다큐먼트 제너레이션
+documentation	다큐멘테이션
+domain	도메인
+donut	도넛
+double-book	더블북
+down	다운
+drag	드래그
+dreamhouse	드림하우스
+dreamhouserealty	드림하우스 리얼티
+drill	드릴
+drill down	드릴 다운
+drive	드라이브
+driver's license	드라이버즈 라이선스
+dry run	드라이 런
+due date	듀 데이트
+due diligence	듀 딜리전스
+due to	듀 투
+duplicate	듀플리컷
+duplicate rule	듀플리컷 룰
+duration	듀레이션
+during planning	듀어링 플래닝
+dynamic	다이내믹
+dynamic actions	다이내믹 액션즈
+dynamic lightning page	다이내믹 라이트닝 페이지
+e-signature	이시그니처
+each	이치
+each other	이치 아더
+earlier	얼리어
+easier	이지어
+eastern	이스턴
+edit	에딧
+edit group	에딧 그룹
+editable	에디터블
+editing	에디팅
+edition	에디션
+editor	에디터
+education	에듀케이션
+effectively	이펙티블리
+efficiency	이피션시
+efficient	이피션트
+efficiently	이피션틀리
+effort	에퍼트
+einstein	아인슈타인
+einstein bots	아인슈타인 봇츠
+einstein lead scoring	아인슈타인 리드 스코어링
+einstein next best action	아인슈타인 넥스트 베스트 액션
+einstein relationship insights	아인슈타인 릴레이션십 인사이츠
+element	엘러먼트
+eliminate	일리미네이트
+email	이메일
+email-to-case	이메일 투 케이스
+emails	이메일즈
+embed	임베드
+employee	임플로이
+emporium	엠포리엄
+enable	인에이블
+encourage	인커리지
+encrypted	인크립티드
+end-to-end	엔드 투 엔드
+end-user	엔드 유저
+endorsement	인도스먼트
+endpoint	엔드포인트
+enforce	인포스
+engage	인게이지
+engagement	인게이지먼트
+engagement interaction	인게이지먼트 인터랙션
+engagement topics	인게이지먼트 타픽스
+engine	엔진
+engineer	엔지니어
+engineering	엔지니어링
+enhance	인핸스
+enhanced	인핸스트
+enhancement	인핸스먼트
+enough	이너프
+ensure	인슈어
+enter	엔터
+enterprise	엔터프라이즈
+entire	인타이어
+entitle a to	인타이틀
+entitlement	인타이틀먼트
+entry	엔트리
+environment	인바이런먼트
+equals	이퀄즈
+erase	이레이즈
+error	에러
+escalate	에스컬레이트
+escalation	에스컬레이션
+essential	이센셜
+evaluate	이밸류에잇
+evaluate whether	이밸류에잇 웨더
+even if	이븐 이프
+even though	이븐 도
+evening	이브닝
+event	이벤트
+event type	이벤트 타입
+events	이벤츠
+events and milestones	이벤츠 앤 마일스톤즈
+every	에브리
+exact	이그잭트
+exactly	이그잭틀리
+exception	익셉션
+execute	엑서큐트
+executive	이그제큐티브
+existing	이그지스팅
+expand	익스팬드
+expect	익스펙트
+expectation	엑스펙테이션
+expected	익스펙티드
+expense	익스펜스
+experience	익스피리언스
+expiration	엑스퍼레이션
+explain	익스플레인
+explicitly	익스플리시틀리
+explore	익스플로어
+export	익스포트
+expose	익스포즈
+express	익스프레스
+expressed interests	익스프레스트 인터레스츠
+extend	익스텐드
+extension	익스텐션
+external	익스터널
+external id	익스터널 아이디
+external object	익스터널 오브젝트
+extra	엑스트라
+extracted from	익스트랙티드 프럼
+factor	팩터
+fake	페이크
+false	폴스
+fast	패스트
+fast-track	패스트 트랙
+fault	폴트
+favorite	페이버릿
+favorites	페이버릿츠
+feature	피처
+february	페브루어리
+feed	피드
+feed tracking	피드 트래킹
+feedback	피드백
+few	퓨
+field	필드
+field mapping file	필드 매핑 파일
+field set	필드 셋
+field-level security	필드 레벨 시큐리티
+fields	필즈
+fill out	필 아웃
+filter	필터
+filtered	필터드
+financial	파이낸셜
+financial account	파이낸셜 어카운트
+financial account list	파이낸셜 어카운트 리스트
+financial account role	파이낸셜 어카운트 로울
+financial account summary	파이낸셜 어카운트 서머리
+financial account transaction	파이낸셜 어카운트 트랜잭션
+financial accounts management	파이낸셜 어카운츠 매니지먼트
+financial assets	파이낸셜 애셋츠
+financial deal	파이낸셜 딜
+financial deal management	파이낸셜 딜 매니지먼트
+financial deal participant	파이낸셜 딜 파티서펀트
+financial deal participants	파이낸셜 딜 파티서펀츠
+financial goal	파이낸셜 골
+financial holding	파이낸셜 홀딩
+financial institution	파이낸셜 인스티튜션
+financial services cloud basic	파이낸셜 서비시즈 클라우드 베이식
+financial services cloud standard	파이낸셜 서비시즈 클라우드 스탠더드
+financial summary	파이낸셜 서머리
+find	파인드
+findings	파인딩즈
+firm	펌
+fiscal	피스컬
+flag	플래그
+flexcard	플렉스카드
+flexible	플렉서블
+flow	플로우
+flow builder	플로우 빌더
+flow orchestration	플로우 오케스트레이션
+flow screen input component	플로우 스크린 인풋 컴포넌트
+flows for financial services cloud	플로우즈 포 파이낸셜 서비시즈 클라우드
+focus on	포커스 온
+folder	폴더
+follow	팔로우
+follow up	팔로우 업
+follow up on	팔로우 업 온
+follow-up	팔로우업
+following	팔로잉
+for	포
+for display	포 디스플레이
+for marketing purposes	포 마케팅 퍼퍼시즈
+for selection	포 실렉션
+forecast	포캐스트
+forecasting	포캐스팅
+forget to	포겟 투
+form	폼
+form factor	폼 팩터
+format	포맷
+former	포머
+forms	폼즈
+formula	포뮬러
+formula field	포뮬러 필드
+forward	포워드
+foundation	파운데이션
+franchise	프랜차이즈
+franchisee	프랜차이지
+free up	프리 업
+freeze	프리즈
+frequency	프리퀀시
+from	프롬
+from scratch	프럼 스크래치
+fsc basic	에프에스씨 베이식
+fsc extension	에프에스씨 익스텐션
+fsc extension psl	에프에스씨 익스텐션
+fsc standard	에프에스씨 스탠다드
+fsc standard psl	에프에스씨 스탠더드
+fuel	퓨얼
+fulfil	풀필
+fulfill	풀필
+function	펑션
+functionality	펑셔낼러티
+future state	퓨처 스테이트
+gain	게인
+gain insights into	게인 인사이츠 인투
+gap analysis	갭 어낼러시스
+gather	개더
+gauge	게이지
+general	제너럴
+generate	제너레이트
+generic	저네릭
+geographically	지오그래피컬리
+geolocation	지오로케이션
+get	겟
+get hands-on	겟 핸즈 온
+get rolled up to	겟 롤드 업 투
+get the benefits of	겟 더 베네핏츠 오브
+give access to	기브 액세스 투
+give credit	기브 크레딧
+given	기븐
+global	글로벌
+global action	글로벌 액션
+globally	글로벌리
+go	고
+goal	고울
+gold	골드
+grace period	그레이스 피리어드
+grant	그랜트
+grant access	그랜트 액세스
+green field	그린 필드
+greenfield	그린필드
+group	그룹
+group members component	그룹 멤버즈 컴포넌트
+group membership	그룹 멤버십
+group record type mapper	그룹 레코드 타입 매퍼
+group-level rollup	그룹 레벨 롤업
+grouped by	그룹드 바이
+guidance	가이던스
+guide a through b	가이드 스루
+guided	가이디드
+handle the call	핸들 더 콜
+handoff	핸드오프
+happen	해픈
+has	해즈
+has to be enabled	해즈 투 비 이네이블드
+hassle	해슬
+have	해브
+have access to	해브 액세스 투
+have to	해브 투
+head office	헤드 오피스
+health	헬쓰
+health check	헬쓰 체크
+heavily	헤빌리
+help	헬프
+help text	헬프 텍스트
+helpdesk	헬프데스크
+helpful	헬프풀
+hidden	히든
+hide	하이드
+hierarchical	하이어라키컬
+hierarchies	하이어라키즈
+hierarchy	하이어라키
+high	하이
+high volume of	하이 볼륨 오브
+high-profile	하이 프로파일
+highlights	하이라이츠
+highly	하일리
+highly capable	하일리 케이퍼블
+hire	하이어
+history	히스토리
+hobby	하비
+hold	홀드
+holding	홀딩
+home	홈
+homepage	홈페이지
+host	호스트
+hours	아워즈
+household	하우스홀드
+household financial account	하우스홀드 파이낸셜 어카운트
+household financial accounts	하우스홀드 파이낸셜 어카운츠
+how	하우
+however	하우에버
+icon	아이콘
+identification document	아이덴티피케이션 다큐먼트
+identifier	아이덴티파이어
+identify	아이덴티파이
+identity	아이덴티티
+identity document	아이덴티티 다큐먼트
+identity verification	아이덴티티 베리피케이션
+if	이프
+ignore	이그노어
+immediately	이미디어틀리
+impact	임팩트
+impeccable	임페커블
+implement	임플러멘트
+implementation	임플러멘테이션
+implementing	임플러멘팅
+import	임포트
+important	임포턴트
+importing	임포팅
+improve	임프루브
+in	인
+in a timely manner	인 어 타임리 매너
+in addition	인 어디션
+in collaboration with	인 컬래버레이션 위드
+in one place	인 원 플레이스
+in order to	인 오더 투
+in place	인 플레이스
+in preparation for	인 프레퍼레이션 포
+in use	인 유스
+in what order	인 왓 오더
+in-app guidance	인 앱 가이던스
+inaccurate	인애큐리트
+inactive	인액티브
+inappropriate	이너프로프리엇
+include	인클루드
+included in	인클루디드 인
+including	인클루딩
+incorrect	인커렉트
+increase	인크리스
+incrementally	인크러멘털리
+independent	인디펜던트
+independent advisor	인디펜던트 어드바이저
+independently	인디펜던틀리
+indicate	인디케이트
+indirect	인디렉트
+individual	인디비주얼
+individual account model	인디비주얼 어카운트 마들
+individual data model	인디비주얼 데이터 마들
+individual model	인디비주얼 마들
+individual object model	인디비주얼 오브젝트 마들
+individual record type mapper	인디비주얼 레코드 타입 매퍼
+individually	인디비주얼리
+industries settings	인더스트리즈 세팅즈
+industry	인더스트리
+industry-specific	인더스트리 스퍼시픽
+influence	인플루언스
+information	인포메이션
+inherit	인헤릿
+inheritance	인헤리턴스
+initial	이니셜
+initiate	이니시에이트
+input	인풋
+insert	인서트
+inside sales	인사이드 세일즈
+insight	인사이트
+inspector	인스펙터
+install	인스톨
+installation	인스톨레이션
+instance	인스턴스
+institutional	인스티튜셔널
+instruction	인스트럭션
+insurance	인슈어런스
+insurance flow templates	인슈어런스 플로우 템플릿츠
+insurance platform	인슈어런스 플랫폼
+insurance policy	인슈어런스 팔러시
+integrate a into b	인티그레이트 인투
+integrate with	인티그레이트 위드
+integration	인티그레이션
+integration procedure	인티그레이션 프러시저
+integration profile	인티그레이션 프로파일
+integration user	인터그레이션 유저
+integrations	인티그레이션즈
+integrity	인테그러티
+intelligent	인텔리전트
+intelligent need-based referrals and scoring	인텔리전트 니드베이스트 리퍼럴즈 앤 스코어링
+intend	인텐드
+interaction	인터랙션
+interaction summaries	인터랙션 서머리즈
+interaction summary	인터랙션 써머리
+interaction summary participant	인터랙션 서머리 파티서펀트
+interactive	인터랙티브
+interest	인터레스트
+interest tag	인터레스트 태그
+interest tags	인터레스트 택스
+interested	인터레스티드
+interface	인터페이스
+intern	인턴
+internal	인터널
+internal audit	인터널 오딧
+interval	인터벌
+intervention	인터벤션
+interview	인터뷰
+introduce	인트러듀스
+invalid	인밸리드
+investment bank	인베스트먼트 뱅크
+investment banking	인베스트먼트 뱅킹
+invoice	인보이스
+involved in	인발브드 인
+irrelevant	이렐러번트
+irreversible	이리버서블
+is	이즈
+ischanged	이즈체인지드
+ispickval	이즈픽밸
+issue	이슈
+it	잇
+it has been determined that	잇 해즈 빈 디터민드 댓
+item	아이템
+items	아이템즈
+job to be done	잡 투 비 던
+joint	조인트
+joint owner	조인트 오우너
+journey	저니
+junction	정크션
+junction object	정크션 아브젝트
+justification	저스티피케이션
+kanban	칸반
+keep	킵
+keep in mind	킵 인 마인드
+key	키
+kicks	킥스
+kind	카인드
+knowledge	날리지
+label	레이블
+language	랭귀지
+language-related	랭귀지 릴레이티드
+later	레이터
+launch	런치
+launcher	런처
+layout	레이아웃
+layouts	레이아웃츠
+lead	리드
+lead & referral	리드 앤 리퍼럴
+lead & referral management	리드 앤 리퍼럴 매니지먼트
+lead assignment rules	리드 어사인먼트 룰즈
+lead engineer	리드 엔지니어
+lead routing	리드 라우팅
+leadership	리더십
+leads	리즈
+learn about	런 어바웃
+learn to use	런 투 유즈
+leave	리브
+left	레프트
+legacy	레거시
+legal	리걸
+legal entity	리걸 엔터티
+length	렝스
+let a handle b	렛 핸들
+level	레벨
+leverage	레버리지
+liability	라이어빌러티
+license	라이선스
+licenses	라이선스
+life event	라이프 이벤트
+life events	라이프 이벤츠
+life events component	라이프 이벤츠 컴포넌트
+lightning	라이트닝
+lightning app builder	라잇닝 앱 빌더
+lightning component	라이트닝 컴포넌트
+lightning flow for fsc	라이트닝 플로우 포 에프에스씨
+lightning page	라이트닝 페이지
+lightning record page	라이트닝 레코드 페이지
+lightning scheduler	라이트닝 스케줄러
+likelihood	라이클리후드
+likely	라이클리
+limit	리밋
+limit access	리밋 액세스
+limitation	리미테이션
+limited	리미티드
+limited timeframe	리미티드 타임프레임
+line of business	라인 오브 비즈니스
+linked to	링크트 투
+list	리스트
+list view	리스트 뷰
+load	로드
+loader	로더
+loan	론
+loan application	론 애플리케이션
+loan approval	론 어프루벌
+loan origination	론 어리지네이션
+local currency	로컬 커런시
+locale	로우캘
+locally	로컬리
+location	로케이션
+lock out	락 아웃
+locked	락트
+lockout	락아웃
+log	로그
+log a case	로그 어 케이스
+log in	로그 인
+logic	라직
+login	로그인
+look to	룩 투
+lookup	룩업
+lookup field	룩업 필드
+loop	루프
+lose	루즈
+loss	로스
+lost	로스트
+low	로우
+macro	매크로
+maintain	메인테인
+major	메이저
+majority owner	머조러티 오우너
+make	메이크
+make modifications	메이크 마디피케이션즈
+make sense of	메이크 센스 오브
+make sure	메이크 슈어
+manage	매니지
+manage finances	매니지 파이낸시즈
+manage flow	매니지 플로우
+managed package	매니지드 패키지
+management	매니지먼트
+manager	매니저
+managerial chain	매니지리얼 체인
+managers	매니저즈
+manual	매뉴얼
+manual sharing	매뉴얼 셰어링
+manually	매뉴얼리
+many-to-many	매니 투 매니
+map	맵
+mapped to	맵트 투
+mapping	매핑
+mark	마크
+market	마킷
+marketing	마케팅
+marketing cloud	마케팅 클라우드
+marketing cloud intelligence	마케팅 클라우드 인텔리전스
+mass	매스
+master	마스터
+master-detail	마스터 디테일
+match	매치
+matching rule	매칭 룰
+max out	맥스 아웃
+medium	미디엄
+meet	밋
+meet requirements	밋 리콰이어먼츠
+meet the requirement	미트 더 리콰이어먼트
+member	멤버
+members	멤버즈
+membership	멤버십
+memo	메모
+mention	멘션
+menu	메뉴
+merchandise	머천다이즈
+merge	머지
+message	메시지
+metadata	메타데이터
+metric	메트릭
+middleware	미들웨어
+migrate	마이그레이트
+milestone	마일스톤
+milestone type	마일스톤 타입
+million	밀리언
+minimal	미니멀
+minimal impact	미니멀 임팩트
+minimize	미니마이즈
+minimum	미니멈
+minority owner	마이노러티 오우너
+miss	미스
+missing	미싱
+mistake	미스테이크
+mitigate	미티게이트
+mobile	모바일
+model	마들
+modernize	마더나이즈
+modification	마디피케이션
+modify	마디파이
+monitor progress	마니터 프라그레스
+monitoring	모니터링
+month	먼스
+more	모어
+more than	모어 댄
+more than one	모어 댄 원
+more than two	모어 댄 투
+mortgage	모기지
+mortgage data model	모기지 데이터 마들
+mortgage flow template	모기지 플로우 템플릿
+mortgage permission set	모기지 퍼미션 셋
+mulesoft anypoint platform	뮬소프트 애니포인트 플랫폼
+multi-currency	멀티 커런시
+multi-language features	멀티 랭귀지 피처즈
+multi-select	멀티 실렉트
+multiple	멀티플
+multiple currencies	멀티플 커런시즈
+multiple relationship groups	멀티플 릴레이션십 그룹스
+must be enabled	머스트 비 이네이블드
+mute	뮤트
+muting	뮤팅
+my	마이
+my domain	마이 도메인
+my top referrers	마이 탑 리퍼러즈
+name	네임
+native	네이티브
+nature	네이처
+navigate	내비게이트
+navigate to	내비게이트 투
+navigation	내비게이션
+navigation bar	내비게이션 바
+necessary	네서세리
+need	니드
+need-based	니드 베이스트
+negative	네거티브
+negotiation	니고우시에이션
+neighboring	네이버링
+network	넷워크
+networking	넷워킹
+new	뉴
+next	넥스트
+nightly	나이틀리
+no	노
+no longer	노 롱거
+nobody	노바디
+node	노우드
+nominate	나미네이트
+non-work day	넌 워크 데이
+normally	노멀리
+northern	노던
+not	낫
+notes	노츠
+notice	노티스
+notification	노티피케이션
+notify	노티파이
+number	넘버
+nurture	너처
+object	오브젝트
+object manager	아브젝트 매니저
+objects	오브젝츠
+occasionally	어케이저널리
+of	오브
+off	오프
+offer	오퍼
+offering	오퍼링
+offset	오프셋
+omit	오밋
+omni-channel	옴니 채널
+omniscript	암니스크립트
+omnistudio	옴니스튜디오
+omnistudio admin	옴니스튜디오 애드민
+omnistudio user	옴니스튜디오 유저
+on	온
+on a daily basis	온 어 데일리 베이시스
+onboard	온보드
+onboarding	온보딩
+once	원스
+once-in-a-lifetime	원스 인 어 라이프타임
+one-size-fits-all	원 사이즈 핏츠 올
+only	온리
+open	오픈
+open an account	오픈 언 어카운트
+open house	오픈 하우스
+operate independently	아퍼레이트 인디펜던틀리
+operation	아퍼레이션
+operator	아퍼레이터
+opportunities	아퍼튜니티즈
+opportunity	아퍼튜너티
+opportunity management	어퍼튜니티 매니지먼트
+opportunity participant	아퍼튜니티 파티서펀트
+opt	압트
+opt in	압트 인
+opt out	압트 아웃
+optimize	압티마이즈
+option	압션
+optional	압셔널
+or	오어
+orchestration	오케스트레이션
+order	오더
+orders	오더즈
+org	오그
+org default currency	오그 디폴트 커런시
+org id	오그 아이디
+organization	오거니제이션
+organization-wide	오거니제이션 와이드
+organized	오거나이즈드
+origin	오리진
+orphaned	오펀드
+other	아더
+out	아웃
+out of the box	아웃 오브 더 박스
+out-of-the-box	아웃 오브 더 박스
+outbound	아웃바운드
+outcome	아웃컴
+outfitters	아웃피터스
+outline	아웃라인
+output	아웃풋
+outside	아웃사이드
+outside of	아웃사이드 오브
+overwhelming	오버웰밍
+overwrite	오버라이트
+own	오운
+owned	오운드
+owner	오너
+owner-based sharing rule	오우너 베이스트 셰어링 룰
+owners	오너즈
+ownership	오우너쉽
+pacific	퍼시픽
+package	패키지
+page	페이지
+page layout	페이지 레이아웃
+page properties	페이지 프라퍼티즈
+pages	페이지스
+pane	페인
+panel	패널
+paper form	페이퍼 폼
+parent	페어런트
+parent account	페어런트 어카운트
+parent company	페어런트 컴퍼니
+participant	파티서펀트
+participant role	파티서펀트 로울
+particular	퍼티큘러
+partner	파트너
+party	파티
+passport	패스포트
+password	패스워드
+past	패스트
+path	패쓰
+pay down debt	페이 다운 뎃
+payment	페이먼트
+peak time	피크 타임
+peer	피어
+pending	펜딩
+per	퍼
+per client	퍼 클라이언트
+perform	퍼폼
+performance	퍼포먼스
+periodic	피리아딕
+permanently	퍼머넌틀리
+permission	퍼미션
+permission set	퍼미션 셋
+permission set license	퍼미션 셋 라이선스
+permissions	퍼미션즈
+person	퍼슨
+person account	퍼슨 어카운트
+person life event	퍼슨 라이프 이벤트
+persona	퍼소나
+personal banker	퍼스널 뱅커
+personalization	퍼스널라이제이션
+personalized	퍼스널라이즈드
+perspective	퍼스펙티브
+phone	폰
+pick up	픽 업
+picklist	픽리스트
+picklist value	픽리스트 밸류
+piece together	피스 투게더
+pipeline	파이프라인
+pitch book	피치 북
+plan ahead	플랜 어헤드
+plan to	플랜 투
+platinum	플래티넘
+playground	플레이그라운드
+point of contact	포인트 오브 컨택트
+policies	폴리시즈
+policy	팔러시
+policy administration	팔러시 애드미니스트레이션
+policyholder	팔러시홀더
+populate	파퓰레이트
+portal	포털
+position	퍼지션
+positively identify	파지티블리 아이덴티파이
+possible cause	파서블 코즈
+post	포스트
+posting	포스팅
+potential	퍼텐셜
+pre-configured	프리컨피겨드
+pre-determined	프리 디터민드
+preassembled	프리어셈블드
+prebuilt	프리빌트
+preconfigured	프리컨피겨드
+predefined	프리디파인드
+predict	프리딕트
+prefer	프리퍼
+preference	프레퍼런스
+preferred	프리퍼드
+prefilled	프리필드
+premium	프리미엄
+prepare for	프리페어 포
+preserve	프리저브
+press release	프레스 릴리스
+prevent	프리벤트
+previous	프리비어스
+price	프라이스
+price book	프라이스 북
+primarily	프라이메럴리
+primary	프라이머리
+primary address	프라이머리 애드레스
+primary group	프라이머리 그룹
+primary group membership	프라이머리 그룹 멤버십
+primary household	프라이머리 하우스홀드
+primary member	프라이머리 멤버
+primary object	프라이머리 압젝트
+primary owner	프라이머리 오우너
+prioritize	프라이오러타이즈
+priority	프라이오러티
+priorvalue	프라이어밸류
+privacy	프라이버시
+private	프라이빗
+private equity	프라이빗 에쿼티
+probability	프라버빌러티
+proceed	프러시드
+process	프로세스
+process builder	프로세스 빌더
+process map	프로세스 맵
+processing	프라세싱
+processing power	프라세싱 파워
+product	프라덕트
+product centric	프라덕트 센트릭
+product-centric	프라덕트 센트릭
+production	프러덕션
+production org	프로덕션 오그
+productivity	프로덕티비티
+products	프로덕츠
+profile	프로파일
+progress	프라그레스
+prohibit	프로히빗
+prohibited	프로히비티드
+promising	프라미싱
+promotional	프러모셔널
+prompt	프람트
+proper	프라퍼
+properly	프라퍼리
+properties	프라퍼티즈
+properties pane	프라퍼티즈 페인
+property	프라퍼티
+prospect	프라스펙트
+protect	프러텍트
+protection	프러텍션
+provide	프러바이드
+provide a access to b	프러바이드 액세스 투
+provide a with b	프러바이드
+proximity	프락시머티
+public	퍼블릭
+public group	퍼블릭 그룹
+public read/write	퍼블릭 리드 라이트
+published	퍼블리시트
+publisher	퍼블리셔
+pull	풀
+purchase	퍼처스
+purpose	퍼퍼스
+qualified	퀄리파이드
+quarter	쿼터
+quarterly earnings call	쿼털리 어닝즈 콜
+question	퀘스천
+questionnaire	퀘스처네어
+queue	큐
+quick	퀵
+quick action	퀵 액션
+quite complex	콰이엇 컴플렉스
+quote	쿼트
+range	레인지
+ranges	레인지스
+rating	레이팅
+rbl rule	알비엘 룰
+re-assign	리어사인
+re-open	리오픈
+reach	리치
+reactivate	리액티베이트
+read	리드
+read-only	리드 오운리
+ready	레디
+real-time access	리얼 타임 액세스
+realty	리얼티
+reason	리즌
+reassign	리어사인
+receive	리시브
+receive a note	리시브 어 노트
+received document	리시브드 다큐먼트
+recent	리슨트
+recently	리슨틀리
+reciprocal	리시프러컬
+reciprocal role	리시프러컬 롤
+recommend	레커멘드
+recommended	레커멘디드
+recommended approach	레커멘디드 어프로치
+record	레코드
+record alert	레코드 얼러트
+record alert category	레코드 얼러트 캐터고리
+record alerts	레코드 얼러츠
+record rollup	레코드 롤업
+record type	레코드 타입
+record-triggered	레코드 트리거드
+records	레코즈
+recordtype	레코드타입
+recordtypeid	레코드 타입 아이디
+recreate	리크리에이트
+recurring	리커링
+recurring holiday	리커링 할러데이
+recycle	리사이클
+redesign	리디자인
+redirect	리디렉트
+reduce	리듀스
+refer a to b	리퍼
+reference	레퍼런스
+referral	리퍼럴
+referral conversion	리퍼럴 컨버전
+referral record type	리퍼럴 레코드 타입
+referral record type mapper	리퍼럴 레코드 타입 매퍼
+referral score	리퍼럴 스코어
+referral scoring	리퍼럴 스코어링
+referrals assigned to me	리퍼럴즈 어사인드 투 미
+referrals rollups	리퍼럴즈 롤업스
+referrer	리퍼러
+reflect	리플렉트
+refresh	리프레시
+regarding	리가딩
+regardless	리가들리스
+region	리전
+regional	리저널
+register	레지스터
+regular	레귤러
+regularly	레귤러리
+regulation	레귤레이션
+rehire	리하이어
+relate	릴레이트
+related	릴레이티드
+related list	릴레이티드 리스트
+related to	릴레이티드 투
+relationship	릴레이션십
+relationship graph	릴레이션십 그래프
+relationship map	릴레이션십 맵
+relationship tree	릴레이션십 트리
+release	릴리스
+relevant	렐러번트
+relies on	릴라이즈 온
+rely on	릴라이 온
+remain	리메인
+reminder	리마인더
+remove	리무브
+remove the need for	리무브 더 니드 포
+renew	리뉴
+renewal	리뉴얼
+repeat	리피트
+repeatable	리피터블
+repeating	리피팅
+repetitive	리페터티브
+replace	리플레이스
+replacement	리플레이스먼트
+report	리포트
+report to	리포트 투
+report type	리포트 타입
+reportable	리포터블
+reporting	리포팅
+reports	리포츠
+represent	레프리젠트
+representative	레프리젠터티브
+request	리퀘스트
+require	리콰이어
+require action	리콰이어 액션
+require that	리콰이어 댓
+required	리콰이어드
+required documents	리콰이어드 다큐먼츠
+required field	리콰이어드 필드
+required value	리콰이어드 밸류
+requirement	리콰이어먼트
+reseller	리셀러
+reserve	리저브
+reserve management	리저브 매니지먼트
+reset	리셋
+reside	리자이드
+reside in	리자이드 인
+residential	레지덴셜
+residential loan application	레지덴셜 론 애플리케이션
+resolve	리절브
+resource	리소스
+resources	리소시즈
+respective	리스펙티브
+respond	리스판드
+response	리스펀스
+restorable	리스토러블
+restore	리스토어
+restrict	리스트릭트
+restrict access to	리스트릭트 액세스 투
+restricted	리스트릭티드
+restriction	리스트릭션
+restriction rules	리스트릭션 룰즈
+result in	리절트 인
+retail	리테일
+retail bank	리테일 뱅크
+retail banking	리테일 뱅킹
+retail banking console	리테일 뱅킹 칸솔
+retail consumer bank	리테일 컨수머 뱅크
+retention	리텐션
+retire	리타이어
+retirement planning	리타이어먼트 플래닝
+retrieve	리트리브
+return	리턴
+revenue	레버뉴
+revert	리버트
+review	리뷰
+rich	리치
+rich text	리치 텍스트
+risk control	리스크 컨트롤
+robust	로버스트
+roi	알오아이
+role	롤
+role hierarchy	롤 하이어라키
+role in group	로울 인 그룹
+roll	롤
+roll down	롤 다운
+roll out	롤 아웃
+roll up	롤 업
+roll-up	롤 업
+roll-up summary	롤업 서머리
+rollup	롤업
+rollupbylookup configuration	롤업 바이 룩업 컨피규레이션
+root node	루트 노우드
+round robin	라운드 라빈
+route	루트
+routinely	루틴리
+routing	라우팅
+routing rules	라우팅 룰즈
+rule	룰
+rules	룰즈
+run	런
+run flows	런 플로우즈
+running	러닝
+rush	러시
+sales	세일즈
+sales person	세일즈 퍼슨
+sales rep	세일즈 렙
+salesforce	세일즈포스
+salesforce connect	세일즈포스 커넥트
+salesforce fsc capabilities	세일즈포스 에프에스씨 케이퍼빌리티즈
+salesforce inbox	세일즈포스 인박스
+same	세임
+sandbox	샌드박스
+satisfaction	새티스팩션
+satisfy	새티스파이
+save	세이브
+savings account	세이빙즈 어카운트
+savings-oriented	세이빙즈 오리엔티드
+scan	스캔
+scattered	스캐터드
+scenario	시나리오
+schedule	스케줄
+schedule an appointment	스케줄 언 어포인트먼트
+schedule-triggered	스케줄 트리거드
+schedule-triggered flow	스케줄 트리거드 플로우
+scheduled	스케줄드
+score	스코어
+scoring	스코어링
+screen	스크린
+screen flow	스크린 플로우
+search	서치
+search for	서치 포
+search layout	서치 레이아웃
+seasonal	시즈널
+second-hand	세컨드핸드
+secondary	세컨데리
+security	시큐리티
+see	씨
+segment	세그먼트
+select	실렉트
+selected	셀렉티드
+selected by	실렉티드 바이
+selection	실렉션
+self-serve	셀프 서브
+self-service	셀프 서비스
+selling	셀링
+send documents flow	센드 다큐먼츠 플로우
+send off	센드 오프
+send referrals	센드 리퍼럴즈
+sensitive	센서티브
+sentiment	센티먼트
+separate	세퍼럿
+sequence	시퀀스
+series	시리즈
+serve as	서브 애즈
+service	서비스
+service level agreement	서비스 레벨 어그리먼트
+services	서비시스
+session	세션
+set	셋
+set of users	셋 오브 유저즈
+set up	셋 업
+sets	세츠
+setting	세팅
+settings	세팅즈
+setup	셋업
+setup page	셋업 페이지
+several	세버럴
+several of	세버럴 오브
+severity	서베러티
+severity field	서베러티 필드
+share	셰어
+share table	셰어 테이블
+sharing	셰어링
+sharing rule	셰어링 룰
+sharing rules	셰어링 룰즈
+shipment	쉽먼트
+shoe	슈
+should	슈드
+show	쇼
+showing	쇼잉
+shown	쇼운
+side panel	사이드 패널
+sift through	시프트 쓰루
+sign-on	사인온
+silver	실버
+similar	시밀러
+simple	심플
+simplify	심플리파이
+single	싱글
+sketch	스케치
+skill	스킬
+skill set	스킬 셋
+skills-based	스킬즈 베이스드
+skip	스킵
+skip non-work days for deadlines	스킵 논 워크 데이즈 포 데드라인즈
+snapshot	스냅샷
+solar	솔라
+solely	소울리
+solution	솔루션
+solutions	솔루션즈
+solve	쏠브
+source	소스
+source system	소스 시스템
+space	스페이스
+specialist	스페셜리스트
+specific	스퍼시픽
+specified	스페시파이드
+specify	스페서파이
+speed up	스피드 업
+spin up	스핀 업
+split	스플릿
+splits	스플리츠
+spouse	스파우스
+spreadsheet	스프레드시트
+stack up	스택 업
+staff	스태프
+stage	스테이지
+stages	스테이지스
+stakeholder	스테이크홀더
+standard	스탠더드
+standard field	스탠더드 필드
+statement	스테잇먼트
+static	스태틱
+static resources	스태틱 리소시즈
+statistics	스터티스틱스
+status	스테이터스
+statuses	스테이터시스
+step	스텝
+step-by-step guidance	스텝 바이 스텝 가이던스
+store	스토어
+streamline	스트림라인
+streamlined	스트림라인드
+strict	스트릭트
+struggle with	스트러글 위드
+studio	스튜디오
+style	스타일
+subdomain	서브도메인
+subject matter expert	서브젝트 매터 엑스퍼트
+submission	서브미션
+submit	서브밋
+submit a claim	서브미트 어 클레임
+submitter	서브미터
+subordinate	서보디닛
+subscription	서브스크립션
+success	석세스
+successful	석세스풀
+such as	써치 애즈
+suggest	서제스트
+suggest -ing	서제스트
+suitable	수터블
+suitable fit	수터블 핏
+summarize	서머라이즈
+summary	써머리
+summary calculation	써머리 캘큘레이션
+supervisor	수퍼바이저
+support	서포트
+support staff	서포트 스태프
+supported	서포티드
+suppose	서포즈
+surface	서피스
+symbol	심벌
+sync	싱크
+system	시스템
+system administrator profile	시스템 어드미니스트레이터 프로파일
+system of record	시스템 오브 레코드
+systematically	시스터매티컬리
+tab	탭
+table	테이블
+tabs	탭스
+tag	택
+tag category	태그 캐터고리
+tailored	테일러드
+take a step	테이크 어 스텝
+take an action	테익 언 액션
+take notes	테이크 노츠
+take steps	테이크 스텝스
+take too long	테이크 투 롱
+target	타깃
+target amount	타깃 어마운트
+target date	타깃 데이트
+target record	타깃 레코드
+target value	타깃 밸류
+task	태스크
+task list	태스크 리스트
+tasks	태스크스
+team	팀
+teams	팀즈
+tech debt	텍 뎃
+template	템플릿
+templated	템플리티드
+temporary	템퍼레리
+terminal	터미널
+territory	테러토리
+test	테스트
+test out	테스트 아웃
+testing	테스팅
+text	텍스트
+than	댄
+that	댓
+the	더
+the following	더 팔로잉
+theme	테마
+therefore	데어포
+third-party	써드 파티
+this	디스
+through	쓰루
+ticket	티킷
+tier	티어
+tight	타이트
+time	타임
+time off	타임 오프
+time-consuming	타임 컨수밍
+timeline	타임라인
+timely	타임리
+tip	팁
+title	타이틀
+to	투
+today	투데이
+token	토큰
+tool	툴
+top priority	탑 프라이오리티
+topics	토픽스
+total	토털
+toward	터워드
+track	트랙
+tracking	트래킹
+trail	트레일
+trailhead	트레일헤드
+transaction	트랜잭션
+transactional system	트랜잭셔널 시스템
+transfer	트랜스퍼
+transfer control	트랜스퍼 컨트로울
+transform	트랜스폼
+transform a to b	트랜스폼
+treat	트리트
+trial	트라이얼
+trial org	트라이얼 오그
+trigger	트리거
+trouble	트러블
+troubleshoot	트러블슛
+troubleshooting	트러블슈팅
+true	트루
+trust	트러스트
+trusted	트러스티드
+try out	트라이 아웃
+try to	트라이 투
+turn off	턴 오프
+two	투
+two-thirds	투 써즈
+type	타입
+types	타입스
+typically	티피클리
+unable	언에이블
+unassigned	언어사인드
+unauthorized	언오쏘라이즈드
+unavailable	언어베일러블
+uncheck	언체크
+uncover	언커버
+undelete	언딜리트
+under	언더
+underlying	언더라잉
+underneath	언더니쓰
+underwriting	언더라이팅
+undo	언두
+unify	유너파이
+unique	유니크
+unique event types	유니크 이벤트 타입스
+universal	유니버설
+universally	유니버설리
+unlike	언라이크
+unlisted	언리스티드
+unlock	언락
+unmanaged extension package	언매니지드 익스텐션 패키지
+unmanaged package	언매니지드 패키지
+unrated	언레이티드
+until	언틸
+up	업
+up the management chain	업 더 매니지먼트 체인
+up to	업 투
+upcoming	업커밍
+update	업데이트
+updates	업데이츠
+upload	업로드
+upon	어판
+upsell	업셀
+upsert	업서트
+urgent	어전트
+ursa	얼사
+usage	유시지
+use	유즈
+use case	유스 케이스
+used	유즈드
+useful	유스풀
+user	유저
+user id	유저 아이디
+user interface	유저 인터페이스
+user license	유저 라이선스
+username	유저네임
+users	유저스
+using	유징
+utility	유틸리티
+utilize	유털라이즈
+vacation	베이케이션
+valid	밸리드
+validate	밸리데이트
+validation	밸리데이션
+validation rule	밸리데이션 룰
+value	밸류
+values	밸류즈
+variable	베리어블
+various	베리어스
+vary	베리
+verification	베리피케이션
+version	버전
+via	바이어
+view	뷰
+view-only	뷰 온리
+viewer	뷰어
+vip	브이아이피
+virtual	버추얼
+visibility	비저빌러티
+visible	비저블
+visit	비짓
+visitor	비지터
+visualforce	비주얼포스
+visualize	비주얼라이즈
+visually	비주얼리
+vlookup	브이룩업
+vulnerability	벌너러빌리티
+walk-through	워크 스루
+want	원트
+warning	워닝
+warranty	워런티
+wealth	웰쓰
+wealth advisor	웰쓰 어드바이저
+wealth management	웰스 매니지먼트
+wealthy	웰시
+weather conditions	웨더 컨디션즈
+web	웹
+web-to-case	웹 투 케이스
+web-to-lead	웹 투 리드
+website	웹사이트
+week	위크
+welcome	웰컴
+when	웬
+when it comes to	웬 잇 컴즈 투
+whenever	웬에버
+where	웨어
+whether	웨더
+whether a or b	웨더
+which	위치
+which of the following	위치 오브 더 팔로잉
+while	와일
+win	윈
+with	위드
+within	위딘
+without	위다웃
+without affecting	위다웃 어펙팅
+without giving	위다웃 기빙
+without much effort	위다웃 머치 에퍼트
+without the need to	위다웃 더 니드 투
+wizard	위저드
+won	원
+work item	워크 아이템
+workflow	워크플로
+working days	워킹 데이즈
+workload	워크로드
+would like to	우드 라이크 투
+write	라이트
+year	이어
+zone	존
+zones	존즈

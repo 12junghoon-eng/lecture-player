@@ -1,4 +1,5 @@
 *.json
 *.log
+__pycache__/
 upload.bat
 setup.html
