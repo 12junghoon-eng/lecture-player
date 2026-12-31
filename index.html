@@ -51,7 +51,8 @@ const store={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v)
 
 let courses=store.get('courses',[]), courseId=store.get('course',''), data=null, tab='lecture';
 let progress=store.get('progress',{courses:{}});
-let token=store.get('token',''), rate=store.get('rate',1);
+let VAULT=store.get('vault',null);   // 이 기기에만 저장되는 암호화 토큰
+let locked=!!VAULT, token='', rate=store.get('rate',1);
 
 /* ---------- 데이터 보관(IndexedDB): 한 번 불러오면 다음부터 자동 ---------- */
 function idb(mode,fn){return new Promise((res,rej)=>{const o=indexedDB.open('studyroom',1);
@@ -238,15 +239,39 @@ function grade(ok){const set=wordSet(),w=set[wf.i];const p=P();p.words[w.w]=ok?M
   if(!(ok&&wf.hideKnown&&p.words[w.w]>=KNOWN)) wf.i++;wf.open=false;saveProgress();render()}
 
 /* ---------- 화면 ---------- */
+function lockView(){return `<form class="card" id="lockForm"><h3>🔒 비밀번호 4자리</h3>
+   <div class="row"><input type="password" id="pw" class="grow" inputmode="numeric" maxlength="4" autocomplete="off" required></div>
+   <label><input type="checkbox" id="keep"> 이 탭을 닫을 때까지 열어두기</label>
+   <div class="row"><button class="primary" id="go">열기</button><span class="grow"></span><button type="button" data-a="forget">비밀번호를 잊었어요</button></div><div id="msg" class="warn" hidden></div></form>`}
+const bytes=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+const enc64=u=>btoa(String.fromCharCode(...u));
+async function pinKey(pin,salt,use){
+  const base=await crypto.subtle.importKey('raw',new TextEncoder().encode(pin),'PBKDF2',false,['deriveKey']);
+  return crypto.subtle.deriveKey({name:'PBKDF2',hash:'SHA-256',salt,iterations:600000},base,{name:'AES-GCM',length:256},false,[use])}
+async function lockToken(t,pin){
+  const salt=crypto.getRandomValues(new Uint8Array(16)),iv=crypto.getRandomValues(new Uint8Array(12));
+  const data=new Uint8Array(await crypto.subtle.encrypt({name:'AES-GCM',iv},await pinKey(pin,salt,'encrypt'),new TextEncoder().encode(t)));
+  VAULT={salt:enc64(salt),iv:enc64(iv),data:enc64(data)};store.set('vault',VAULT);store.set('fails',0);store.set('token','')}
+async function unlock(pin){
+  const key=await pinKey(pin,bytes(VAULT.salt),'decrypt');
+  return new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:bytes(VAULT.iv)},key,bytes(VAULT.data)))}
+function forget(){store.set('vault',null);store.set('token','');store.set('fails',0);try{sessionStorage.removeItem('t')}catch(e){}location.reload()}
+async function enter(t){
+  token=t;locked=false;syncMsg='불러오는 중…';
+  if(courseId&&courses.includes(courseId)) await openCourse(courseId); else render();
+  try{await pullGitHub()}catch(e){syncMsg='동기화 실패 ('+e.message+')';render()}}
 function setup(){return `<div class="card"><h3>1. 이 PC의 파일 열기</h3>
    <p class="sub">lecture-data\\courses 폴더의 .json 파일을 고르세요. 여러 개를 한 번에 골라도 되고, 한 번 열면 다음부터 자동으로 열려요.</p>
    <input type="file" id="files" accept=".json" multiple></div>
-  <div class="card"><h3>2. GitHub에서 불러오기 (다른 PC·휴대폰, 진도 동기화)</h3>
-   <p class="sub">${OWNER}/${REPO} 한 곳에만 접근하는 토큰을 만들어 넣으세요 (Contents: Read and write). 토큰은 이 브라우저에만 저장돼요.</p>
-   <div class="row"><input type="password" id="token" class="grow" placeholder="github_pat_..." value="${esc(token)}">
-   <button class="primary" data-a="connect">불러오기</button>${token?'<button data-a="forget">토큰 지우기</button>':''}</div></div>
+  <div class="card"><h3>2. GitHub에서 불러오기 (휴대폰·다른 PC, 진도 동기화)</h3>
+   ${VAULT?`<p>이 기기는 비밀번호 4자리로 연결돼 있어요.</p><div class="row"><button data-a="lock">🔒 잠그기</button><button data-a="forget">이 기기에서 연결 지우기</button></div>`
+   :`<p class="sub">처음 한 번만 ${OWNER}/${REPO} 전용 토큰과 사용할 비밀번호 4자리를 넣으세요. 다음부터는 비밀번호만 넣으면 돼요.</p>
+   <div class="row"><input type="password" id="token" class="grow" placeholder="github_pat_..." autocomplete="off"></div>
+   <div class="row"><input type="password" id="newpin" class="grow" placeholder="비밀번호 숫자 4자리" inputmode="numeric" maxlength="4" autocomplete="off">
+   <button class="primary" data-a="connect">연결</button></div>`}</div>
   <div id="msg" class="warn" hidden></div>`}
 function render(){
+  if(locked){$('#top').innerHTML='<b>📚 공부방</b>';$('#app').innerHTML=lockView();return}
   $('#top').innerHTML=(data?`<select id="course">${courses.map(c=>`<option ${c===courseId?'selected':''}>${esc(c)}</option>`).join('')}</select>
     ${[['lecture','🎧 강의'],['quiz','✏️ 문제'],['word','🔤 단어']].map(([k,n])=>`<button data-a="tab" data-n="${k}" class="${tab===k?'on':''}">${n}</button>`).join('')}`:'<b>📚 공부방</b>')
     +`<span class="grow"></span><span class="sub" id="sync">${esc(syncMsg)}</span>${data?'<button data-a="tab" data-n="setup">⚙️</button>':''}`;
@@ -278,10 +303,22 @@ document.addEventListener('click',async ev=>{
   else if(a==='flip'){wf.open=!wf.open;render()}
   else if(a==='sayWord')say(n,true);
   else if(a==='know')grade(true); else if(a==='dunno')grade(false);
-  else if(a==='connect'){token=$('#token').value.trim();if(!token)return;b.disabled=true;b.textContent='불러오는 중…';
-    try{await pullGitHub();store.set('token',token)}catch(e){render();fail(new Error('불러오기 실패: '+e.message+' (토큰 권한과 레포 이름을 확인하세요)'))}}
-  else if(a==='forget'){token='';store.set('token','');render()}
+  else if(a==='connect'){const t=$('#token').value.trim(),pin=$('#newpin').value;
+    if(!t||!/^\d{4}$/.test(pin)) return fail(new Error('토큰과 숫자 4자리를 넣어 주세요.'));
+    token=t;b.disabled=true;b.textContent='불러오는 중…';
+    try{await pullGitHub();await lockToken(t,pin);render()}catch(e){token='';render();fail(new Error('불러오기 실패: '+e.message+' (토큰 권한을 확인하세요)'))}}
+  else if(a==='lock'){try{sessionStorage.removeItem('t')}catch(e){}location.reload()}
+  else if(a==='forget'){if(confirm('이 기기에 저장한 토큰을 지울까요?'))forget()}
 });
+document.addEventListener('submit',async ev=>{
+  if(ev.target.id!=='lockForm')return;ev.preventDefault();
+  const go=$('#go'),keep=$('#keep').checked;go.disabled=true;go.textContent='여는 중…';
+  let t;try{t=await unlock($('#pw').value)}catch(e){const n=store.get('fails',0)+1;store.set('fails',n);
+    if(n>=5){forget();return}
+    go.disabled=false;go.textContent='열기';fail(new Error(`비밀번호가 맞지 않아요. ${5-n}번 더 틀리면 이 기기의 연결이 지워져요.`));return}
+  store.set('fails',0);
+  if(keep)try{sessionStorage.setItem('t',t)}catch(e){}
+  await enter(t)});
 document.addEventListener('change',async ev=>{
   const t=ev.target;
   if(t.id==='course')openCourse(t.value);
@@ -290,8 +327,11 @@ document.addEventListener('change',async ev=>{
   else if(t.id==='files'){try{let last;for(const f of t.files){last=f.name.replace(/\.json$/i,'');await saveCourse(last,JSON.parse(await f.text()))}
       if(last)await openCourse(courses.includes('FSC')?'FSC':last)}catch(e){fail(e)}}
 });
-(async()=>{ if(courseId&&courses.includes(courseId)) await openCourse(courseId); else render();
-  if(token){try{progress=merge((await remoteProgress()).json,progress);store.set('progress',progress);render()}catch(e){syncMsg='동기화 실패';render()}}})();
+(async()=>{
+  store.set('token','');
+  if(VAULT){let t='';try{t=sessionStorage.getItem('t')||''}catch(e){}
+    if(t) await enter(t); else render(); return}
+  if(courseId&&courses.includes(courseId)) await openCourse(courseId); else render()})();
 </script>
 </body>
 </html>

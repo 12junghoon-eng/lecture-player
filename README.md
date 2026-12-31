@@ -10,6 +10,10 @@
 다른 PC나 휴대폰에서는 비공개 레포 `12junghoon-eng/lecture-data` 전용 토큰(Contents: Read and write)을 넣어 불러옵니다.
 이때 북마크·진도·단어 기록은 `lecture-data/progress.json` 에 동기화됩니다.
 
+## 비밀번호 잠금
+기기마다 처음 한 번 토큰과 숫자 4자리를 넣으면, 다음부터 4자리만 입력합니다.
+암호화한 토큰은 그 기기의 브라우저에만 저장되고 레포에는 올라가지 않습니다. 5번 틀리면 지워집니다.
+
 ## ADM 데이터 다시 만들기
     python tools/build_adm.py ADM_study-notes.md ADM.json
 
