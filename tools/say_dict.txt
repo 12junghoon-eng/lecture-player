@@ -5,6 +5,7 @@ ability	어빌러티
 ability to	어빌러티 투
 accelerate	액셀러레이트
 accept	억셉트
+accepting	억셉팅
 access	액세스
 access to	액세스 투
 accessible	액세서블
@@ -54,8 +55,10 @@ actual	액추얼
 actual value	액추얼 밸류
 actually	액추얼리
 ad-hoc	애드혹
+adams	애덤스
 add	애드
 add up to	애드 업 투
+addams	애덤스
 addition	어디션
 additional	어디셔널
 address	어드레스
@@ -70,6 +73,7 @@ advanced	어드밴스트
 advanced currency management	어드밴스드 커런시 매니지먼트
 advertise	애드버타이즈
 advise	어드바이즈
+advisor	어드바이저
 affect	어펙트
 after-save	애프터 세이브
 agency	에이전시
@@ -146,6 +150,7 @@ assign	어사인
 assigned	어사인드
 assigned to	어사인드 투
 assigned to him	어사인드 투 힘
+assigning	어사이닝
 assignment	어사인먼트
 assignment logic	어사인먼트 라직
 assist	어시스트
@@ -200,10 +205,12 @@ backup	백업
 balance	밸런스
 bank teller	뱅크 텔러
 banker	뱅커
+banking	뱅킹
 banner	배너
 bar	바
 based	베이스드
 based on	베이스트 온
+basic	베이직
 batch job	배치 잡
 be	비
 be able to	비 에이블 투
@@ -252,6 +259,7 @@ billion	빌리언
 bin	빈
 birth	버쓰
 blank	블랭크
+blocks	블록스
 bold	볼드
 bolt	볼트
 book	북
@@ -260,6 +268,7 @@ bookmark	북마크
 bookmarks	북마크스
 boolean	불리언
 boost	부스트
+bot	봇
 both	보쓰
 bottleneck	바틀넥
 boutique	부티크
@@ -269,6 +278,7 @@ branch office	브랜치 오피스
 branch unit	브랜치 유닛
 branch unit customer	브랜치 유닛 커스터머
 branch unit related record	브랜치 유닛 릴레이티드 레코드
+branches	브랜치스
 branching	브랜칭
 branded	브랜디드
 branding	브랜딩
@@ -293,6 +303,7 @@ business milestone	비즈니스 마일스톤
 business performance	비즈니스 퍼포먼스
 business rules engine	비즈니스 룰즈 엔진
 business unit	비즈니스 유닛
+businesses	비즈니시스
 button	버튼
 by	바이
 by default	바이 디폴트
@@ -327,6 +338,7 @@ categorize	캐터고라이즈
 category	캐터고리
 cause	코즈
 celebration	셀러브레이션
+center	센터
 certain	서튼
 certified	서티파이드
 challenge	챌린지
@@ -363,6 +375,7 @@ closed	클로즈드
 closed won	클로즈드 원
 cloud	클라우드
 cluttered	클러터드
+code	코드
 collaborate	컬래버레이트
 collaboration	컬래버레이션
 collaborative	컬래버러티브
@@ -485,6 +498,7 @@ cover	커버
 create	크리에이트
 created	크리에이티드
 creation	크리에이션
+creator	크리에이터
 credentials	크리덴셜즈
 credit union	크레딧 유니언
 criteria	크라이티어리아
@@ -529,6 +543,7 @@ data loader	데이터 로더
 data migration	데이터 마이그레이션
 data processing engine	데이터 프로세싱 엔진
 data type	데이터 타입
+dataloader	데이터 로더
 dataraptor	데이터 랩터
 date	데이트
 date of birth	데이트 오브 버스
@@ -580,6 +595,7 @@ design	디자인
 design phase	디자인 페이즈
 designate	데지그네이트
 designate a as b	데지그네이트
+desktop	데스크톱
 detail	디테일
 detail page	디테일 페이지
 detailed	디테일드
@@ -612,6 +628,7 @@ diverse	다이버스
 division	디비전
 do business with	두 비즈니스 위드
 do so	두 소
+document	다큐먼트
 document checklist item	다큐먼트 체크리스트 아이템
 document generation	다큐먼트 제너레이션
 documentation	다큐멘테이션
@@ -713,7 +730,9 @@ events and milestones	이벤츠 앤 마일스톤즈
 every	에브리
 exact	이그잭트
 exactly	이그잭틀리
+excel	엑셀
 exception	익셉션
+exchange	익스체인지
 execute	엑서큐트
 executive	이그제큐티브
 existing	이그지스팅
@@ -737,10 +756,12 @@ external	익스터널
 external id	익스터널 아이디
 external object	익스터널 오브젝트
 extra	엑스트라
+extract	익스트랙트
 extracted from	익스트랙티드 프럼
 factor	팩터
 fake	페이크
 false	폴스
+family	패밀리
 fast	패스트
 fast-track	패스트 트랙
 fault	폴트
@@ -870,6 +891,7 @@ guide a through b	가이드 스루
 guided	가이디드
 handle the call	핸들 더 콜
 handoff	핸드오프
+hank	행크
 happen	해픈
 has	해즈
 has to be enabled	해즈 투 비 이네이블드
@@ -905,6 +927,7 @@ home	홈
 homepage	홈페이지
 host	호스트
 hours	아워즈
+house	하우스
 household	하우스홀드
 household financial account	하우스홀드 파이낸셜 어카운트
 household financial accounts	하우스홀드 파이낸셜 어카운츠
@@ -1013,6 +1036,7 @@ intervention	인터벤션
 interview	인터뷰
 introduce	인트러듀스
 invalid	인밸리드
+investment	인베스트먼트
 investment bank	인베스트먼트 뱅크
 investment banking	인베스트먼트 뱅킹
 invoice	인보이스
@@ -1068,6 +1092,7 @@ length	렝스
 let a handle b	렛 핸들
 level	레벨
 leverage	레버리지
+liabilities	라이어빌리티즈
 liability	라이어빌러티
 license	라이선스
 licenses	라이선스
@@ -1169,6 +1194,7 @@ metadata	메타데이터
 metric	메트릭
 middleware	미들웨어
 migrate	마이그레이트
+migration	마이그레이션
 milestone	마일스톤
 milestone type	마일스톤 타입
 million	밀리언
@@ -1237,6 +1263,7 @@ non-work day	넌 워크 데이
 normally	노멀리
 northern	노던
 not	낫
+note	노트
 notes	노츠
 notice	노티스
 notification	노티피케이션
@@ -1253,6 +1280,7 @@ offer	오퍼
 offering	오퍼링
 offset	오프셋
 omit	오밋
+omni	옴니
 omni-channel	옴니 채널
 omniscript	암니스크립트
 omnistudio	옴니스튜디오
@@ -1366,6 +1394,7 @@ pipeline	파이프라인
 pitch book	피치 북
 plan ahead	플랜 어헤드
 plan to	플랜 투
+platform	플랫폼
 platinum	플래티넘
 playground	플레이그라운드
 point of contact	포인트 오브 컨택트
@@ -1381,6 +1410,7 @@ possible cause	파서블 코즈
 post	포스트
 posting	포스팅
 potential	퍼텐셜
+powerpoint	파워포인트
 pre-configured	프리컨피겨드
 pre-determined	프리 디터민드
 preassembled	프리어셈블드
@@ -1420,6 +1450,7 @@ proceed	프러시드
 process	프로세스
 process builder	프로세스 빌더
 process map	프로세스 맵
+processes	프로세시스
 processing	프라세싱
 processing power	프라세싱 파워
 product	프라덕트
@@ -1466,8 +1497,11 @@ quick	퀵
 quick action	퀵 액션
 quite complex	콰이엇 컴플렉스
 quote	쿼트
+quoting	쿼팅
 range	레인지
 ranges	레인지스
+raptor	랩터
+rate	레이트
 rating	레이팅
 rbl rule	알비엘 룰
 re-assign	리어사인
@@ -1658,8 +1692,10 @@ schedule-triggered flow	스케줄 트리거드 플로우
 scheduled	스케줄드
 score	스코어
 scoring	스코어링
+scott	스콧
 screen	스크린
 screen flow	스크린 플로우
+scripts	스크립츠
 search	서치
 search for	서치 포
 search layout	서치 레이아웃
@@ -1669,6 +1705,7 @@ secondary	세컨데리
 security	시큐리티
 see	씨
 segment	세그먼트
+segmentation	세그먼테이션
 select	실렉트
 selected	셀렉티드
 selected by	실렉티드 바이
@@ -1703,6 +1740,7 @@ severity	서베러티
 severity field	서베러티 필드
 share	셰어
 share table	셰어 테이블
+shared	셰어드
 sharing	셰어링
 sharing rule	셰어링 룰
 sharing rules	셰어링 룰즈
@@ -1735,6 +1773,7 @@ solve	쏠브
 source	소스
 source system	소스 시스템
 space	스페이스
+special	스페셜
 specialist	스페셜리스트
 specific	스퍼시픽
 specified	스페시파이드
@@ -1761,6 +1800,7 @@ statuses	스테이터시스
 step	스텝
 step-by-step guidance	스텝 바이 스텝 가이던스
 store	스토어
+streaming	스트리밍
 streamline	스트림라인
 streamlined	스트림라인드
 strict	스트릭트
@@ -1782,6 +1822,7 @@ suggest	서제스트
 suggest -ing	서제스트
 suitable	수터블
 suitable fit	수터블 핏
+summaries	서머리즈
 summarize	서머라이즈
 summary	써머리
 summary calculation	써머리 캘큘레이션
@@ -1799,6 +1840,8 @@ system of record	시스템 오브 레코드
 systematically	시스터매티컬리
 tab	탭
 table	테이블
+tableau	태블로
+tablet	태블릿
 tabs	탭스
 tag	택
 tag category	태그 캐터고리
@@ -1851,6 +1894,7 @@ to	투
 today	투데이
 token	토큰
 tool	툴
+toolbox	툴박스
 top priority	탑 프라이오리티
 topics	토픽스
 total	토털
@@ -1994,6 +2038,7 @@ without much effort	위다웃 머치 에퍼트
 without the need to	위다웃 더 니드 투
 wizard	위저드
 won	원
+word	워드
 work item	워크 아이템
 workflow	워크플로
 working days	워킹 데이즈

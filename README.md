@@ -12,8 +12,16 @@
 - `notes/과목.md` : study-notes. 채점 뒤 끊어 읽기, 이야기, 기본 개념 탭으로 보입니다.
 - `progress.json` : 진도, 북마크, 기록, 메모. 웹페이지가 자동으로 저장합니다.
 
-## ADM 데이터 다시 만들기
-    python tools/build_adm.py ../lecture-data/notes/ADM.md ../lecture-data/courses/ADM.json
+## 데이터 다시 만들기
+`courses/FSC.json` 은 예전 `build.js` 로 만든 파일에 아래 두 단계를 더한 것입니다. `build.js` 로 다시 만들면 두 단계도 다시 돌려야 합니다.
+
+    python tools/upgrade_fsc.py 원본FSC.json FSC.json ../lecture-data/notes/FSC.md      (선택지 원문, 영어 -> 해석)
+    python tools/build_vocab.py FSC FSC.json 단어장.md                                   (품사, 형태, 원형, 빈도)
+
+    python tools/build_adm.py ../lecture-data/notes/ADM.md ADM.json
+    python tools/build_vocab.py ADM ADM.json ../lecture-data/notes/ADM.md
+
+`build_vocab.py` 는 `pip install spacy` 와 `en_core_web_sm` 모델이 필요합니다.
 
 강의 장면에는 FSC 형식에 더해 `table`(표)과 `box` 의 `mono`(줄 맞춘 그림)를 씁니다.
 

@@ -2,7 +2,7 @@
 # 강의는 노트의 문장을 강의 순서로 다시 엮어서 만든다. 노트를 고치고 다시 돌리면 강의도 바뀐다.
 # 사용: python build_adm.py ADM_study-notes.md ADM.json
 import re, json, sys, os
-src, out = sys.argv[1], sys.argv[2]
+src, out = (sys.argv[1:] + ['', ''])[:2]
 text = open(src, encoding='utf-8-sig').read().replace('\r\n', '\n')
 
 def section(x, name):
@@ -33,6 +33,14 @@ def nobold(s):
 def ye(s):
     c = ord(speak(s)[-1:] or '가'); return '이에요' if 0xAC00 <= c <= 0xD7A3 and (c - 0xAC00) % 28 else '예요'
 
+def word(k):
+    """사전에 없으면 복수형 s 를 떼고 찾아 본다"""
+    if k in DIC: return DIC[k]
+    if k.endswith('s') and k[:-1] in DIC and not k.endswith('ss'):
+        v = DIC[k[:-1]]
+        return v[:-1] + '츠' if k.endswith('ts') and v.endswith('트') else v + ('시즈' if re.search('(c|s|g|ch)es$', k) else '스' if k[-2] in 'kpft' else '즈')
+    return None
+
 def speak(s, eq=', '):
     """한국어 목소리가 읽을 글: 영어 용어를 한글 발음으로"""
     s = nobold(clean(s))
@@ -41,6 +49,7 @@ def speak(s, eq=', '):
     s = re.sub(r'^\s*=\s*', '', s); s = re.sub(r'\s+=\s+', eq, s)
     for i, w in enumerate(('첫째', '둘째', '셋째', '넷째', '다섯째')): s = re.sub('①②③④⑤'[i] + r'(?=\([^)]*\)[가-힣]|[은는이가을를도])', w, s).replace('①②③④⑤'[i], ', ' + w + ', ')
     s = re.sub(r'\s*\([^()]*\)(?=[가-힣])', '', s)
+    s = re.sub(r'(?<=[가-힣])\s*\([A-Za-z][A-Za-z \-/&,.]*\)', '', s)
     s = re.sub(r'\s*\(([^()]*)\)', r', \1, ', s)
     s = re.sub(r'\s+[+/·]\s+', ', ', s)
     s = re.sub(r'["“”‘’]', '', s); s = re.sub(r"(?<![A-Za-z])'|'(?![A-Za-z])", '', s); s = re.sub(r'[\[\]{}<>|_#]', ' ', s)
@@ -51,8 +60,8 @@ def speak(s, eq=', '):
         while i < len(words):
             for n in range(min(4, len(words) - i), 0, -1):
                 k = ' '.join(words[i:i + n]).lower().rstrip("'")
-                if k in DIC and not (n == 1 and words[i].isupper() and len(words[i]) == 1):
-                    out.append(DIC[k]); i += n; break
+                if word(k) and not (n == 1 and words[i].isupper() and len(words[i]) == 1):
+                    out.append(word(k)); i += n; break
             else:
                 w = words[i]
                 if w.isupper() and 1 <= len(w) <= 5: out.append(''.join(ABC[c] for c in w if c in ABC))
@@ -172,10 +181,12 @@ def lecture(q, x, mine):
         lines.append(ko('%s. %s' % (nobold(c[0]), c[-1]), say='%s. %s' % (speak(re.sub(r'\s*\(.*?\)', '', c[0])), speak(c[-1]))))
     if concepts: add('기본 개념', '용어부터 잡고 가요', items, lines)
     n = len(ans)
-    add('직접 골라 보기', '정답 %s 골라 보세요' % ('하나를' if n == 1 else NUM[n] + '를'),
-        [{'k': 'opt', 'at': 0, 'id': o['id'], 'text': o['t']} for o in q['opts']],
-        [ko('이제 보기를 볼게요. 정답은 %s예요.' % NUM[n] if n > 1 else '이제 보기를 볼게요. 정답은 하나예요.'),
-         ko('잠깐 시간을 드릴게요. 직접 골라 보세요! 🤔', wait=8000)])
+    items, lines = [], [ko('이제 보기를 볼게요. 정답은 %s예요.' % NUM[n] if n > 1 else '이제 보기를 볼게요. 정답은 하나예요.')]
+    for o in q['opts']:
+        items.append({'k': 'opt', 'at': len(lines), 'id': o['id'], 'text': o['t'], 'ko': o['ko']})
+        lines += [dict(en(o['t']), t='%s. %s' % (o['id'], nobold(o['t'])), say='%s. %s' % (o['id'], en(o['t']).get('say') or nobold(o['t']))), ko('%s. %s' % (o['id'], nobold(o['ko'])), say=speak(o['ko']))]
+    lines.append(ko('잠깐 시간을 드릴게요. 직접 골라 보세요! 🤔', wait=8000))
+    add('직접 골라 보기', '정답 %s 골라 보세요' % ('하나를' if n == 1 else NUM[n] + '를'), items, lines)
     si, sl, more = story(section(x, '이야기로 보면'), no)
     m = re.search(r'(?m)^💡 \*\*비유:?\*\*:?\s*(.+)$', x)
     if m:
