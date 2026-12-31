@@ -54,16 +54,16 @@ async function openCourse(id) {
 /* ===== 노트 .md / 문제집 .md 읽기 ===== */
 function splitNotes(t) {
   const out = {};
-  for (const x of t.replace(/\r\n/g, '\n').split(/^(?=## 📝 NO\. \d+)/m).slice(1)) {
+  for (const x of t.replace(/\r\n/g, '\n').split(/^(?=## 📝 NO\. \d+)/m).filter(x => /^## 📝 NO/.test(x))) {
     const no = +x.match(/NO\. (\d+)/)[1], sec = [];
     for (const p of x.replace(/<a id=[^>]*><\/a>/g, '').split(/^(?=### )/m).slice(1)) { const i = p.indexOf('\n'); sec.push({ h: p.slice(4, i).trim(), b: p.slice(i + 1).replace(/^---\s*$/gm, '').trim() }); }
-    out[no] = sec;
+    sec.title = (x.split('\n')[0].split('—')[1] || '').split(' · ')[0].trim(); out[no] = sec;
   }
   return out;
 }
 function parseQuizMd(t) {
   const quiz = [];
-  for (const x of t.replace(/\r\n/g, '\n').split(/^(?=## .*NO\.?\s*\d+)/m).slice(1)) {
+  for (const x of t.replace(/\r\n/g, '\n').split(/^(?=## .*NO\.?\s*\d+)/m).filter(x => /^## .*NO/.test(x))) {
     const no = +x.match(/NO\.?\s*(\d+)/)[1], [front, ...rest] = x.split(/<details>/), back = rest.join('');
     const list = s => [...s.matchAll(/^\s*-\s*\*\*([A-H])\.\*\*\s*(.*)$/gm)].map(m => [m[1], m[2].trim()]);
     const en = list(front), kor = Object.fromEntries(list(back.split('</details>')[0]));
@@ -525,39 +525,16 @@ function homeView() {
 }
 const histTable = r => `<div style="overflow-x:auto"><table class="hist"><tr><th>일시</th><th>방식</th><th>점수</th><th>정답률</th><th>틀린 번호</th></tr>${r.map(x => `<tr><td>${esc(x.date)}</td><td>${esc(x.mode)}</td><td>${esc(x.score)}</td><td><b>${esc(x.pct)}</b></td><td>${esc(x.wrong)}</td></tr>`).join('')}</table></div>`;
 function historyView() { const h = P().history; return `<div class="narrow stack"><div class="row"><h1 class="grow">${esc(courseId)} 학습 기록</h1><button class="btn" data-a="exportHist" ${h.length ? '' : 'disabled'}>history.md로 내려받기</button></div><p class="sub">예전 Quiz-note의 history.md와 bookmarks.json은 설정에서 파일로 가져올 수 있어요.</p><div class="panel">${h.length ? histTable(h.slice().reverse()) : '아직 기록이 없어요. 문제를 풀면 여기에 쌓여요.'}</div></div>`; }
-const PROMPT = `첨부한 시험 문제를 아래 마크다운 규격으로 한 문제도 빠짐없이 변환해줘. 원문은 줄이지 마.
-
-## 📝 NO. 1
-
-### 🇬🇧 Question (English)
-(영문 문제)
-
-- **A.** (영문 보기)
-- **B.** (영문 보기)
-
-<details>
-<summary>🇰🇷 한국어 번역 및 정답 보기</summary>
-
-> ✅ **정답:** **\`A\`**
-
-**(한국어 문제)**
-- **A.** (한국어 보기)
-- **B.** (한국어 보기)
-</details>
-
-### 📖 단어·숙어 및 핵심 용어 정리
-- **단어**: 뜻
-
----
-정답이 여러 개면 \`A, C\`처럼 적고, 결과는 .md 파일로 저장할 수 있게 코드 블록 하나로 출력해줘.`;
 function setupView() {
   const vs = (l, k) => { const v = voices(l); return `<select class="field" id="${k}"><option value="">자동 선택</option>${v.map(x => `<option ${opt[k] === x.name ? 'selected' : ''}>${esc(x.name)}</option>`).join('')}</select>`; };
   return `<div class="narrow stack"><h1>설정</h1><div id="msg" class="err" hidden></div>
     <div class="panel stack"><h2>GitHub에서 불러오기</h2>${VAULT ? `<p>이 기기는 비밀번호 4자리로 연결돼 있어요. 진도는 자동으로 저장돼요.</p><p class="sub">${esc(syncMsg)}</p><div class="row"><button class="btn main" data-a="syncNow">지금 동기화</button><button class="btn" data-a="lock">🔒 잠그기</button><button class="btn" data-a="forget">연결 지우기</button></div>` : `<p class="sub">이 기기에서 처음 한 번만 ${OWNER}/${REPO} 토큰과 사용할 숫자 4자리를 넣으세요. 다음부터는 4자리만 넣으면 돼요.</p>
       <div class="row"><input type="password" class="field grow" id="token" placeholder="github_pat_..." autocomplete="off" aria-label="GitHub 토큰"></div><div class="row"><input type="password" class="field grow" id="newpin" inputmode="numeric" maxlength="4" autocomplete="off" placeholder="비밀번호 숫자 4자리" aria-label="비밀번호 숫자 4자리"><button class="btn main" data-a="connect">연결</button></div>`}</div>
-    <div class="panel stack"><h2>파일로 열기</h2><p class="sub">lecture-data 폴더의 courses/*.json(과목)과 notes/*.md(노트)를 한꺼번에 고를 수 있어요. 문제집 .md, 예전 history.md, bookmarks.json도 돼요.</p><input type="file" id="files" accept=".json,.md,.txt" multiple aria-label="파일 열기"></div>
+    <div class="panel stack"><h2>파일로 열기</h2><p class="sub">lecture-data 폴더의 courses/*.json(과목)과 notes/*.md(노트)를 한꺼번에 고를 수 있어요. 새 과목은 아래 프롬프트로 만든 문제집, 노트, 단어장, 강의 대본을 고르세요. 예전 history.md, bookmarks.json도 돼요.</p><input type="file" id="files" accept=".json,.md,.txt" multiple aria-label="파일 열기"></div>
     <div class="panel stack"><h2>목소리</h2><div class="row"><span style="width:60px">한국어</span>${vs('ko', 'voKo')}<button class="btn" data-a="tryKo">들어 보기</button></div><div class="row"><span style="width:60px">영어</span>${vs('en', 'voEn')}<button class="btn" data-a="tryEn">들어 보기</button></div><p class="sub">PC에서는 Edge의 "Natural" 목소리가 가장 자연스러워요.</p></div>
-    <details class="panel"><summary>새 문제집 .md 만들 때 쓰는 프롬프트</summary><div class="note"><pre>${esc(PROMPT)}</pre></div><button class="btn" data-a="copyPrompt">프롬프트 복사</button></details></div>`;
+    <div class="panel stack"><h2>새 덤프로 과목 만들기</h2><p class="sub">아래 순서대로 프롬프트를 복사해 Claude에 붙여 넣으세요. 결과를 <b>과목이름_종류</b>로 저장해 위의 "파일로 열기"에서 고르면 한 과목으로 합쳐져요. 10문제씩 나눠 만들어도 돼요.</p>
+      ${PROMPTS.map((x, i) => `<details class="pr"><summary><b>${i + 1}. ${x.name}</b> <span class="sub">${x.file}</span></summary><p class="sub" style="margin:8px 0">${x.need}</p><button class="btn main" data-a="copyPrompt" data-n="${i}">프롬프트 복사</button><div class="note"><pre>${esc(x.text)}</pre></div></details>`).join('')}
+      <div class="row"><span class="grow sub">다 만든 과목은 파일로 내려받아 lecture-data/courses 폴더에 넣고 올리면 다른 기기에서도 보여요.</span><button class="btn" data-a="exportCourse" ${data ? '' : 'disabled'}>${esc(courseId || '과목')}.json 내려받기</button></div></div></div>`;
 }
 function lockView() { return `<form class="panel stack" id="lockForm" style="max-width:380px;margin:8vh auto 0"><h1>비밀번호 4자리</h1><input type="password" id="pw" class="field" style="width:100%;font-size:1.6rem;text-align:center;letter-spacing:.4em" inputmode="numeric" maxlength="4" autocomplete="off" required aria-label="비밀번호 4자리"><label class="row"><input type="checkbox" id="keep"> 이 탭을 닫을 때까지 열어두기</label><button class="btn main big" id="go" style="width:100%">열기</button><div id="msg" class="err" hidden></div><button type="button" class="btn plain sub" data-a="forget">비밀번호를 잊었어요</button></form>`; }
 
@@ -619,7 +596,8 @@ const acts = {
     try { await pullGitHub(); await lockToken(t, pin); view = 'home'; await openCourse(courses.includes(courseId) ? courseId : courses[0]); } catch (e) { token = ''; b.disabled = false; b.textContent = '연결'; setSync(''); fail(`연결하지 못했어요: ${e.message}. 토큰이 ${REPO}를 열 수 있는지 확인하세요.`); }
   },
   async syncNow() { try { await pullGitHub(); await pushProgress(); await openCourse(courseId); toast('동기화했어요.'); } catch (e) { fail('동기화하지 못했어요: ' + e.message); } }, lock() { session.set(''); location.reload(); }, forget() { if (confirm('이 기기에 저장한 연결을 지울까요? 다시 쓰려면 토큰을 넣어야 해요.')) forget(); },
-  tryKo: () => speak('안녕하세요! 이번 강의를 시작할게요.', false), tryEn: () => speak('Which three features should be part of the solution design?', true), async copyPrompt() { try { await navigator.clipboard.writeText(PROMPT); toast('프롬프트를 복사했어요.'); } catch { toast('복사하지 못했어요. 글을 직접 골라 복사해 주세요.'); } },
+  tryKo: () => speak('안녕하세요! 이번 강의를 시작할게요.', false), tryEn: () => speak('Which three features should be part of the solution design?', true), async copyPrompt(n) { try { await navigator.clipboard.writeText(PROMPTS[n].text); toast(PROMPTS[n].name + ' 프롬프트를 복사했어요.'); } catch { toast('복사하지 못했어요. 글을 직접 골라 복사해 주세요.'); } },
+  exportCourse() { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify({ ...data, lectures: data.lectures.map(({ _ms, ...l }) => l) })], { type: 'application/json' })); a.download = courseId + '.json'; a.click(); },
 };
 document.addEventListener('click', e => { const b = e.target.closest('[data-a]'); if (!b || b.disabled) return; if (e.detail && b.blur && !b.closest('dialog')) b.blur(); acts[b.dataset.a]?.(b.dataset.n, b); });
 document.addEventListener('submit', async e => {
@@ -646,9 +624,39 @@ document.addEventListener('change', async e => {
   else if (t.id === 'wkind' || t.id === 'wsort') { wf[t.id.slice(1)] = t.value; render(); }
   else if (t.id === 'files') openFiles([...t.files]);
 });
+async function need(id, f) { const c = await take(id); if (!c) throw new Error(`${f}: "${id}" 문제집이 없어요. 문제집을 먼저 열거나 파일 이름을 과목이름_종류로 바꿔 주세요.`); return c; }
+const splitRaw = t => Object.fromEntries(t.replace(/\r\n/g, '\n').split(/^(?=## 📝 NO\. \d+)/m).filter(x => /^## 📝 NO/.test(x)).map(x => [+x.match(/NO\. (\d+)/)[1], x.endsWith('\n') ? x : x + '\n']));
+let sayBase = null;
+async function sayDict(c) {
+  if (!sayBase) { sayBase = {}; try { for (const l of (await (await fetch('tools/say_dict.txt')).text()).split(/\r?\n/)) { const [a, b] = l.split('\t'); if (b) sayBase[a] = b; } } catch { /* 파일로 열면 못 읽음 */ } }
+  const d = { ...sayBase }; for (const w of c.words) { const p = plain(w.p || ''); if (/^[가-힣 ]+$/.test(p) && /^[A-Za-z][A-Za-z .'&/-]*$/.test(w.w)) d[w.w.toLowerCase()] ||= p; } return d;
+}
+/* 노트의 보기 설명, 시험 포인트, 제목을 문제에 채운다 */
+function fromNotes(c, n) {
+  for (const q of c.quiz) {
+    const s = n[q.no]; if (!s) continue; const g = k => s.find(x => x.h.includes(k))?.b || '';
+    if (!q.title && s.title) q.title = s.title;
+    for (const l of g('보기별').split('\n')) { const x = l.split('|').map(y => y.trim()), o = q.opts.find(y => x[1] && y.id === x[1].replace(/\W/g, '')); if (o && x.length > 4) o.why = x[x.length - 2]; }
+    const p = g('시험 포인트').split('\n').filter(x => x.trim()); if (p.length) q.point = p;
+    const w = g('확인 필요'); if (w) q.doubt = w.split('\n').filter(x => x.trim());
+  }
+}
+function addVocab(c, t) {
+  c.vocab ||= {}; const text = {}; for (const q of c.quiz) text[q.no] = plain([q.q, ...q.opts.map(o => o.t)].join(' ')).toLowerCase(); let n = 0;
+  for (const x of t.replace(/\r/g, '').split(/^(?=## +NO)/m).filter(x => /^## +NO/.test(x))) {
+    const no = +x.match(/\d+/)[0], rows = x.split('\n').filter(l => l.startsWith('|')).map(l => l.replace(/^\||\|\s*$/g, '').split('|').map(y => y.trim())), H = rows[0] || [], ix = k => H.findIndex(h => h.includes(k)), list = [];
+    for (const r of rows.slice(2)) { const get = k => ix(k) < 0 ? '' : (r[ix(k)] || ''), w = plain(get('단어')); if (!w) continue; const o = { w, p: get('발음'), m: get('뜻'), pos: plain(get('품사')) || '' }; if (get('형태')) o.f = plain(get('형태')); if (get('원형') && plain(get('원형')) !== w) o.b = plain(get('원형')); if (/☁|salesforce/i.test(get('구분'))) o.sf = 1; list.push(o); n++; }
+    c.vocab[no] = list;
+  }
+  const all = new Map(); for (const [no, l] of Object.entries(c.vocab)) for (const w of l) { const a = all.get(w.w) || { ...w, nos: [] }; delete a.f; a.nos.push(+no); all.set(w.w, a); a.fs = [...(a.fs || []), w.f, w.w, w.b].filter(Boolean).map(y => y.toLowerCase()); }
+  for (const a of all.values()) { const f = [...new Set(a.fs)].map(y => new RegExp('(?<![a-z])' + y.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(?![a-z])')); a.n = Object.values(text).filter(y => f.some(r => r.test(y))).length; delete a.fs; for (const no of a.nos) for (const w of c.vocab[no]) if (w.w === a.w) w.n = a.n; }
+  c.words = [...all.values()]; return n;
+}
 async function openFiles(files) {
   const got = []; let last = '';
   try {
+    const rank = f => /\.json$/i.test(f.name) ? 0 : /문제/.test(f.name) ? 1 : /노트|note/i.test(f.name) ? 3 : /단어|vocab/i.test(f.name) ? 4 : /강의|대본/.test(f.name) ? 5 : 2;
+    files.sort((a, b) => rank(a) - rank(b));
     for (const f of files) {
       const id = f.name.replace(/\.(json|md|txt)$/i, ''), s = (await f.text()).replace(/^\uFEFF/, '');
       if (/\.json$/i.test(f.name)) {
@@ -659,10 +667,24 @@ async function openFiles(files) {
       } else if (/\| *풀이 일시 *\|/.test(s)) {
         for (const l of s.split('\n')) { const c = l.trim().split('|').slice(1, -1).map(x => x.trim()); if (c.length < 6 || !/^\d{4}-/.test(c[0])) continue; const h = P(c[1].replace(/\.md$/, '')).history; if (!h.some(r => r.date === c[0] && r.score === c[3] && r.mode === c[2])) h.push({ date: c[0], mode: c[2], score: c[3], pct: c[4], wrong: c[5], old: true }); }
         got.push('학습 기록');
-      } else if (/^### 🇬🇧 문제/m.test(s)) { const k = id.replace(/[_-]?study-notes?.*/i, '') || courseId || 'FSC'; await put('note:' + k, s); got.push(k + ' 노트'); }
-      else { const quiz = parseQuizMd(s); if (!quiz.length) throw new Error(f.name + '에서 문제를 찾지 못했어요.'); const old = await take(id); if (old && old.lectures?.length) throw new Error(`${id} 과목이 이미 있어서 덮어쓰지 않았어요. 파일 이름을 바꿔 주세요.`); await saveCourse(id, { title: id, lectures: [], words: [], quiz }); last = id; got.push(`${id} (${quiz.length}문제)`); }
+      } else {
+        const cid = id.replace(/[_ -]*(study-?notes?|문제집?|노트|단어장?|vocab|강의|대본).*$/i, '') || courseId || id;
+        if (/^# NO\. \d+ *\|/m.test(s) && /^== /m.test(s)) {
+          const c = await need(cid, f.name), r = LectureScript.parse(s, c.quiz, await sayDict(c)); if (r.bad.length) throw new Error(`${f.name} 대본을 고쳐 주세요. ${r.bad.slice(0, 5).join(' / ')}`);
+          const m = new Map(c.lectures.map(l => [l.no, l])); r.lectures.forEach(l => m.set(l.no, l)); c.lectures = [...m.values()].sort((a, b) => a.no - b.no); await saveCourse(cid, c); last = cid; got.push(`${cid} 강의 ${r.lectures.length}개`);
+        } else if (/^### 🇬🇧 문제/m.test(s)) {
+          const k = 'note:' + cid, old = splitRaw(await take(k) || ''), add = splitRaw(s); await put(k, Object.values({ ...old, ...add }).join('')); if (await take(cid)) { const c = await take(cid); fromNotes(c, splitNotes(s)); await saveCourse(cid, c); } last ||= cid; got.push(`${cid} 노트 ${Object.keys(add).length}개`);
+        } else if (/^\|[^\n]*단어[^\n]*\| *(품사|발음)/m.test(s) && /^## +NO\.? *\d+/m.test(s)) {
+          const c = await need(cid, f.name), n = addVocab(c, s); await saveCourse(cid, c); last = cid; got.push(`${cid} 단어 ${n}개`);
+        } else {
+          const quiz = parseQuizMd(s); if (!quiz.length) throw new Error(f.name + '에서 문제를 찾지 못했어요.');
+          const old = await take(cid); if (old && !old.local) throw new Error(`${cid} 과목이 이미 있어서 덮어쓰지 않았어요. 파일 이름을 바꿔 주세요.`);
+          const m = new Map((old?.quiz || []).map(q => [q.no, q])); quiz.forEach(q => m.set(q.no, q));
+          const c = { title: cid, lectures: [], words: [], ...old, local: true, quiz: [...m.values()].sort((a, b) => a.no - b.no) }; const n = await take('note:' + cid); if (n) fromNotes(c, splitNotes(n)); await saveCourse(cid, c); last = cid; got.push(`${cid} (${quiz.length}문제)`);
+        }
+      }
     }
-    saveProgress(); view = 'home'; await openCourse(courses.includes(courseId) ? courseId : courses.includes('FSC') ? 'FSC' : last || courses[0] || ''); toast('열었어요: ' + got.join(', '));
+    saveProgress(); view = 'home'; await openCourse(last && !['FSC', 'ADM'].includes(last) ? last : courses.includes(courseId) ? courseId : courses.includes('FSC') ? 'FSC' : last || courses[0] || ''); toast('열었어요: ' + got.join(', '));
   } catch (e) { fail('파일을 열지 못했어요. ' + e.message); }
 }
 
