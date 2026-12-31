@@ -1,10 +1,10 @@
 @font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(fonts/Pretendard-Regular.subset.woff2) format("woff2")}
 @font-face{font-family:Pretendard;font-weight:700;font-display:swap;src:url(fonts/Pretendard-Bold.subset.woff2) format("woff2")}
-:root{
+:root{color-scheme:light;
   --board:#1f4238;--board2:#19362e;--chalk:#f3f6ee;--chalk-dim:#b4c9bf;--yellow:#ffe07a;--board-line:#3d6558;
   --bg:#eceff0;--paper:#fff;--paper2:#f4f6f6;--ink:#16221f;--ink2:#5a6865;--line:#d3dad8;
   --green:#1b6b55;--green-soft:#dff0e9;--ok:#16784f;--ok-soft:#e1f4ea;--no:#c0332b;--no-soft:#fbe7e5;--star:#c98a00;--star-soft:#fdf2d6}
-[data-theme=dark]{
+[data-theme=dark]{color-scheme:dark;
   --bg:#141a19;--paper:#1d2523;--paper2:#252e2c;--ink:#e9efec;--ink2:#9fb0ab;--line:#35413e;
   --green:#6fd0b0;--green-soft:#21403a;--ok:#66d49e;--ok-soft:#173a2b;--no:#ff9a90;--no-soft:#452422;--star:#ffd15c;--star-soft:#40351a}
 *{box-sizing:border-box}
@@ -118,8 +118,8 @@ button.it.opt:hover{border-color:var(--chalk)}
 .under{padding:16px 4px}
 .under h1{font-size:1.35rem;line-height:1.4}
 .side{background:var(--paper);border:1px solid var(--line);border-radius:12px;display:flex;flex-direction:column;height:calc(100vh - 100px);position:sticky;top:76px;overflow:hidden}
-.tabs{display:flex;border-bottom:1px solid var(--line);overflow-x:auto;flex-shrink:0}
-.tabs button{flex:1;background:none;border:0;border-bottom:3px solid transparent;padding:11px 10px;color:var(--ink2);white-space:nowrap}
+.tabs{display:flex;flex-wrap:wrap;border-bottom:1px solid var(--line);flex-shrink:0}
+.tabs button{flex:1 0 auto;background:none;border:0;border-bottom:3px solid transparent;padding:11px 10px;color:var(--ink2);white-space:nowrap}
 .tabs button.on{color:var(--green);border-bottom-color:var(--green);font-weight:700}
 .sidebody{overflow-y:auto;flex:1;padding:8px}
 .toc{display:flex;gap:10px;width:100%;text-align:left;background:none;border:0;border-radius:8px;padding:10px 12px}
